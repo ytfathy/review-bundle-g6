@@ -143,7 +143,8 @@ function stats(sub) {
 const solved = s => Math.min(TOTALS[s.id], Object.keys(saved[s.id] || {}).length);
 function home() {
   document.title = 'Grade 6 Review | International Education Egypt';
-  app.innerHTML = `<h1>Choose a subject</h1><p class="sub">Open a subject, then choose the lessons you want to answer.</p><nav class="tiles">${SUBJECTS.map(s => `<a class="tile" href="#${s.id}" style="--c:${s.c}"><span aria-hidden="true">${s.icon}</span><b>${s.name}<small>${TOTALS[s.id].toLocaleString('en')} questions</small><progress max="${TOTALS[s.id]}" value="${solved(s)}" aria-hidden="true"></progress><small>${solved(s).toLocaleString('en')} answered</small></b></a>`).join('')}</nav>`;
+  const all = SUBJECTS.reduce((n, s) => n + TOTALS[s.id], 0), done = SUBJECTS.reduce((n, s) => n + solved(s), 0);
+  app.innerHTML = `<div class="hero"><div><h1>Choose a subject</h1><p class="sub">Open a subject, then choose the lessons you want to answer.</p></div><p class="all"><b>${done.toLocaleString('en')}</b> of ${all.toLocaleString('en')} questions answered<progress max="${all}" value="${done}" aria-hidden="true"></progress></p></div><nav class="tiles">${SUBJECTS.map((s, i) => `<a class="tile" href="#${s.id}" style="--c:${s.c};--d:${i}"><span class="stage"><img src="img/icons/${s.id}.webp" alt="" width="168" height="168"></span><span class="info"><b>${s.name}</b><small>${TOTALS[s.id].toLocaleString('en')} questions</small><progress max="${TOTALS[s.id]}" value="${solved(s)}" aria-hidden="true"></progress><small>${solved(s).toLocaleString('en')} answered</small></span></a>`).join('')}</nav>`;
 }
 function subject(sub) {
   const { secs } = BANK[sub.id], qs = BANK[sub.id].qs.filter(q => picks[sub.id].includes(q.s)), count = secs.map((_, i) => qs.filter(q => q.s === i).length);
