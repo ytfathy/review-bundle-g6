@@ -73,11 +73,15 @@ input[type=number]{width:90px;border:2px solid #9aa9c3;border-radius:10px;paddin
 @media(max-width:640px){.tiles{grid-template-columns:1fr}.tile,.tile:nth-child(n+4){grid-column:auto;flex-direction:row;align-items:center;gap:14px;padding:10px 16px 10px 10px;border-radius:20px}.stage{flex:none;width:104px;height:104px;margin:0;border-radius:16px}.stage img{width:94px;height:94px}.info{flex:1;min-width:0}.tile b{font-size:20px}header>div{gap:8px;padding:10px}header img{width:44px;height:44px}header b{font-size:19px}header small{display:block;font-size:13px;line-height:1.3}header a{font-size:14px;padding:7px 9px}.q{padding:14px}.dock{padding:8px 10px;gap:8px}.dock .btn{padding:7px 12px}}
 @media(prefers-reduced-motion:reduce){.tile,.stage img{transition:none;animation:none}}
 </style>
+<link rel="stylesheet" href="recall.css">
 </head>
 <body>
 <header><div><img src="logo.png" alt="International Education Egypt"><div><b>Grade 6 Review Bundle</b><small>International Education Egypt</small></div><a href="#" id="home" hidden>All subjects</a><a href="/auth/logout">Log out</a></div></header>
 <main id="app"></main>
 <script src="data/totals.js"></script>
+<script src="recall.js"></script>
+<script src="math-recall.js"></script>
+<script src="subject-recall.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

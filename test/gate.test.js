@@ -55,6 +55,10 @@ const get = (path, u) => mw(new Request('https://review-bundle-g6.vercel.app' + 
 
 test('anonymous visitors can load the sample but full banks stay private', async () => {
   const { demoPaths } = await import('../demo-paths.js');
+  assert.equal(demoPaths.has('/math-recall.js'), false);
+  assert.equal((await get('/math-recall.js')).status, 302);
+  assert.equal(demoPaths.has('/subject-recall.js'), false);
+  assert.equal((await get('/subject-recall.js')).status, 302);
   for (const path of demoPaths) {
     assert.equal((await get(path)).headers.get('x-middleware-next'), '1', path);
   }

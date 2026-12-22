@@ -173,6 +173,7 @@ function examSetup(sub) {
   const { secs, qs } = BANK[sub.id], by = secs.map((_, i) => qs.filter(q => q.s === i && examable(q)));
   document.title = `${sub.name} | Grade 6 Review Bundle`; app.style.setProperty('--c', sub.c);
   app.innerHTML = `<h1>${sub.name}</h1><p class="sub">Choose your lessons first. Then start an exam and get a score, or practise all their questions.</p>
+    <a class="rc-entry" href="#${sub.id}/recall">Quick Recall →</a>
     <form id="make"><div class="row"><button class="btn g" type="button" id="all">Choose all lessons</button><button class="btn g" type="button" id="none">Clear</button></div>
     ${[...new Set(secs.map(s => s.g))].map(g => `<fieldset><legend>${g}</legend>${secs.map((s, i) => s.g === g && by[i].length ? `<label class="pick"><input type="checkbox" value="${i}"><span>${s.n} <small>(${qs.filter(q => q.s === i).length})</small></span></label>` : '').join('')}</fieldset>`).join('')}
     <div class="dock"><label for="count">Questions in the exam</label><input type="number" id="count" min="1" value="20" inputmode="numeric" required><span id="max"></span><button class="btn" id="go">Start exam</button><button class="btn g" type="button" id="practise">Practise</button></div></form>`;
@@ -218,8 +219,23 @@ function prune(sub) { const ids = new Set(BANK[sub.id].qs.map(q => q.id)), r = s
 function route() {
   if (examOn && !confirm('Leave this exam? Your answers will be lost.')) return history.pushState(null, '', here);
   examOn = false; here = location.hash; const [id, page] = here.slice(1).split('/');
-  const sub = SUBJECTS.find(s => s.id === id), open = page === 'practice' && picks[id] ? subject : examSetup; $('#home').hidden = !sub; scrollTo(0, 0); window.speechSynthesis?.cancel();
+  const sub = SUBJECTS.find(s => s.id === id), code = here.split('/')[2];
+  $('#home').hidden = !sub; scrollTo(0, 0); window.speechSynthesis?.cancel();
   if (!sub) return home();
+  function open(sub) {
+    if (page==='recall') return showRecall(sub,code);
+    if (page==='practice' && code) {
+      const lesson = recallLessons(id).find(l=>l.code===code);
+      if (!lesson) return examSetup(sub);
+      picks[id] = [lesson.index];
+      subject(sub);
+      $('#sec').hidden = true;
+      $('.top').appendChild(el('a','rc-back','← Quick Recall')).href = '#'+id+'/recall/'+code;
+      return;
+    }
+    return page==='practice' && picks[id] ? subject(sub) : examSetup(sub);
+  }
+  if (window.DEMO && (page==='recall' || (page==='practice' && code))) return open(sub);
   if (window.DEMO) {
     picks[id] = [BANK[id].qs[0].s];
     if (page !== 'practice') return demoSetup(sub);
@@ -230,7 +246,8 @@ function route() {
   }
   if (window.BANK?.[sub.id]) return open(sub);
   app.innerHTML = '<p class="none">Loading questions…</p>';
-  const s = document.createElement('script'); s.src = `data/${sub.id}.js`; s.onload = () => { s.remove(); prune(sub); if (location.hash === here) open(sub); };
+  const requested = here;
+  const s = document.createElement('script'); s.src = `data/${sub.id}.js`; s.onload = () => { s.remove(); prune(sub); if (location.hash === requested) open(sub); };
   s.onerror = () => { s.remove(); app.innerHTML = '<p class="none">The questions could not be loaded. Check your connection, then open the subject again.</p>'; }; document.head.append(s);
 }
 if (window.DEMO) SUBJECTS.filter(s => ['english','german'].includes(s.id)).forEach(prune);

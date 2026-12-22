@@ -5,6 +5,8 @@ export const demoPaths = new Set([
   "/demo.css",
   "/demo-bank.js",
   "/app.js",
+  "/recall.js",
+  "/recall.css",
   "/logo.png",
   "/fonts/lilita-one.woff2",
   "/img/icons/math.webp",

@@ -47,6 +47,7 @@ function demoSetup(sub) {
     <h1>${secs[index].n}</h1>
     <div><span>${exam.length} questions available</span><button type="button" class="btn">Start Exam</button></div>
   </section>
+  <a class="rc-entry" href="#${sub.id}/recall">Quick Recall →</a>
   <h2>More lessons with a subscription</h2>
   <div class="locked">${secs.map((lesson,i)=>i===index?'':`
     <button type="button"><span>${lesson.n}</span><small><span aria-hidden="true">🔒</span> Locked</small></button>`).join('')}
