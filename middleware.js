@@ -4,6 +4,7 @@
 import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@supabase/ssr';
 import { next } from '@vercel/functions';
 import { loginPage, notSubscribedPage, messagePage } from './auth-pages.js';
+import { demoPaths } from './demo-paths.js';
 
 const env = k => (process.env[k] || '').trim();
 export const norm = s => String(s ?? '').trim().toLowerCase();
@@ -27,6 +28,7 @@ export const matchesLicense = (rows, email, code) =>
 export default async function middleware(request) {
   const url = new URL(request.url), path = url.pathname;
   const out = new Headers();
+  if (demoPaths.has(path)) return next();
   const KEY = env('SUPABASE_ANON_KEY'), CODE = env('PROGRAM_CODE');
   // Keep only https://xxxx.supabase.co even if a longer URL (e.g. .../rest/v1/) was pasted.
   let SUPABASE_URL = '';

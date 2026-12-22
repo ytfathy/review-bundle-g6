@@ -6,7 +6,7 @@ const SUBJECTS = [
   { id: 'german', name: 'German', icon: '💬', c: '#8f1d3f' },
   { id: 'ess', name: 'English Social Studies', icon: '🌍', c: '#5b3aa0' }
 ];
-const PAGE = 20, KEY = 'iee-g6-review-v1', app = document.getElementById('app');
+const PAGE = 20, KEY = window.DEMO ? 'iee-g6-demo-v1' : 'iee-g6-review-v1', app = document.getElementById('app');
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const el = (tag, cls, html = '') => { const e = document.createElement(tag); if (cls) e.className = cls; e.innerHTML = html; return e; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -138,10 +138,15 @@ function card(q, n, sub, exam) {
 const picks = {};   // { subject: [lesson indexes chosen on the first page] }
 function stats(sub) {
   const e = $('#score'); if (!e) return; const qs = BANK[sub.id].qs.filter(q => picks[sub.id]?.includes(q.s)), r = saved[sub.id] || {}, done = qs.filter(q => q.id in r);
+  if (window.DEMO && done.length === qs.length && !$('.offer')) {
+    app.append(demoOffer());
+    if (e.textContent) showOffer();
+  }
   e.textContent = `${done.length.toLocaleString('en')} of ${qs.length.toLocaleString('en')} answered · ${done.filter(q => r[q.id]).length.toLocaleString('en')} correct`;
 }
 const solved = s => Math.min(TOTALS[s.id], Object.keys(saved[s.id] || {}).length);
 function home() {
+  if (window.DEMO) return demoHome();
   document.title = 'Grade 6 Review Bundle | International Education Egypt';
   const all = SUBJECTS.reduce((n, s) => n + TOTALS[s.id], 0), done = SUBJECTS.reduce((n, s) => n + solved(s), 0);
   app.innerHTML = `<div class="hero"><div><h1>Choose a subject</h1><p class="sub">Open a subject, then choose the lessons you want to answer.</p></div><p class="all"><b>${done.toLocaleString('en')}</b> of ${all.toLocaleString('en')} questions answered<progress max="${all}" value="${done}" aria-hidden="true"></progress></p></div><nav class="tiles">${SUBJECTS.map((s, i) => `<a class="tile" href="#${s.id}" style="--c:${s.c};--d:${i}"><span class="stage"><img src="img/icons/${s.id}.webp" alt="" width="168" height="168"></span><span class="info"><b>${s.name}</b><small>${TOTALS[s.id].toLocaleString('en')} questions</small><progress max="${TOTALS[s.id]}" value="${solved(s)}" aria-hidden="true"></progress><small>${solved(s).toLocaleString('en')} answered</small></span></a>`).join('')}</nav>`;
@@ -164,6 +169,7 @@ let examOn = false;   // true while there are answers that leaving the page woul
 /* Written answers are marked by the student and matching shows mistakes while solving, so neither can be in an exam. */
 const examable = q => q.t !== 'short' && q.t !== 'match';
 function examSetup(sub) {
+  if (window.DEMO) return demoSetup(sub);
   const { secs, qs } = BANK[sub.id], by = secs.map((_, i) => qs.filter(q => q.s === i && examable(q)));
   document.title = `${sub.name} | Grade 6 Review Bundle`; app.style.setProperty('--c', sub.c);
   app.innerHTML = `<h1>${sub.name}</h1><p class="sub">Choose your lessons first. Then start an exam and get a score, or practise all their questions.</p>
@@ -201,6 +207,7 @@ function examRun(sub, list, retake) {
     if (wrong.length) add(`Retake ${wrong.length} wrong question${wrong.length > 1 ? 's' : ''}`, () => examRun(sub, shuffle(wrong), true), 'btn');
     add('New exam', () => { examSetup(sub); scrollTo(0, 0); }, wrong.length ? 'btn g' : 'btn');
     if (right && right < list.length) add('Show wrong answers only', b => { const only = b.textContent.startsWith('Show wrong'); cards.forEach((c, i) => c.hidden = only && ok[i]); b.textContent = only ? 'Show all answers' : 'Show wrong answers only'; host.scrollIntoView(); }, 'btn g');
+    if (window.DEMO) $('#result').append(demoOffer());
     scrollTo(0, 0); $('.result').focus({ preventScroll: true });
   };
 }
@@ -213,9 +220,18 @@ function route() {
   examOn = false; here = location.hash; const [id, page] = here.slice(1).split('/');
   const sub = SUBJECTS.find(s => s.id === id), open = page === 'practice' && picks[id] ? subject : examSetup; $('#home').hidden = !sub; scrollTo(0, 0); window.speechSynthesis?.cancel();
   if (!sub) return home();
+  if (window.DEMO) {
+    picks[id] = [BANK[id].qs[0].s];
+    if (page !== 'practice') return demoSetup(sub);
+    subject(sub);
+    $('#sec').hidden = true;
+    $('.top a').textContent = 'Lesson menu';
+    return;
+  }
   if (window.BANK?.[sub.id]) return open(sub);
   app.innerHTML = '<p class="none">Loading questions…</p>';
   const s = document.createElement('script'); s.src = `data/${sub.id}.js`; s.onload = () => { s.remove(); prune(sub); if (location.hash === here) open(sub); };
   s.onerror = () => { s.remove(); app.innerHTML = '<p class="none">The questions could not be loaded. Check your connection, then open the subject again.</p>'; }; document.head.append(s);
 }
+if (window.DEMO) SUBJECTS.filter(s => ['english','german'].includes(s.id)).forEach(prune);
 addEventListener('hashchange', route); route();

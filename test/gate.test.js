@@ -53,7 +53,21 @@ after(() => server.close());
 const cookieFor = u => `sb-localhost-auth-token=base64-${b64({ access_token: jwt(u), refresh_token: 'r', token_type: 'bearer', expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) + 3600, user: { id: u.sub, email: u.email } })}`;
 const get = (path, u) => mw(new Request('https://review-bundle-g6.vercel.app' + path, { headers: u ? { cookie: cookieFor(u) } : {} }));
 
-test('not signed in: every page and file redirects to /login', async () => {
+test('anonymous visitors can load the sample but full banks stay private', async () => {
+  const { demoPaths } = await import('../demo-paths.js');
+  for (const path of demoPaths) {
+    assert.equal((await get(path)).headers.get('x-middleware-next'), '1', path);
+  }
+  for (const user of [USERS.paid, USERS.other]) {
+    assert.equal((await get('/demo.html', user)).headers.get('x-middleware-next'), '1');
+  }
+  assert.equal((await get('/demo.html?code=sample')).headers.get('x-middleware-next'), '1');
+  for (const key of ['math','english','ess','german','science','totals']) {
+    assert.equal((await get('/data/' + key + '.js')).status, 302);
+  }
+});
+
+test('not signed in: protected pages and files redirect to /login', async () => {
   for (const p of ['/', '/index.html', '/assets/logo.png', '/data/q2_m4.js', '/middleware.js']) {
     const r = await get(p);
     assert.equal(r.status, 302, p);
