@@ -1,75 +1,572 @@
 // Supplementary examples mapped by subject and exact source section title.
-addRecall("science", "Unit 4 · Lesson 2: Chemical Equations & Conservation of Mass", "SC02", "A balanced equation has the same number of atoms of each element on both sides.", "2H₂ + O₂ → 2H₂O", "Count the atoms on the left. Two pairs of H give 4 H, and one pair of O gives 2 O.|Count the right side. Two water molecules contain 4 H and 2 O.|Both totals match. Mass is conserved.", "Change the coefficient in front of a formula. Changing a subscript changes the substance.");
-addRecall("science", "Unit 4 · Lesson 3: Thermal Energy & Chemical Processes", "SC03", "Heat moves from warmer to cooler objects. Track energy from the point of view of the system.", "Endothermic → heat in / Exothermic → heat out", "Choose the contents of a cold pack as the system.|As they dissolve, they absorb heat from the surroundings.|The surroundings cool. This process is endothermic.", "Conduction involves contact, convection moves fluid, and radiation can travel through space.");
-addRecall("science", "Unit 4 · Lesson 4: Unit 4 Review", "SC04", "Follow both the atoms and the energy. A change in the mass on a scale can mean matter crossed the system boundary.", "Closed system → same total mass", "Imagine a reaction that releases gas from a mixture weighing 50 g.|After 3 g of gas escapes, the material left weighs 47 g.|Include the escaped gas. 47 g + 3 g = 50 g.", "A catalyst speeds up a reaction. It does not create more atoms.");
-addRecall("ess", "Lesson 5: Roman Empire", "SS01", "Trace how competing leaders changed the way Rome was ruled.", "44 BCE → 31 BCE → 27 BCE", "Caesar’s assassination led to civil war.|Octavian defeated Antony and Cleopatra at Actium.|Octavian became Augustus, the first Roman emperor.", "BCE years count down as time moves forward.");
-addRecall("ess", "Lesson 6: The Decline of the Roman Empire", "SS02", "Connect the size of the empire to the cost of protecting and supplying it.", "Long borders → more troops → higher costs", "Imagine a frontier far from Rome.|Moving soldiers and food takes time and money.|Pressure on taxes and supplies can weaken an empire.", "Separate a long-term weakness from the event that finally brought down the western empire.");
-addRecall("ess", "Lesson 7: Large Forces at Work", "SS03", "Trace how a natural event could affect farming and society far away.", "Less sunlight → cooler seasons → poor harvests", "Some historians link volcanic eruptions to clouds that blocked sunlight.|Shorter growing seasons could reduce the food supply.|Food shortages could make an already strained society less stable.", "A possible contributing factor is different from a proven single cause.");
-addRecall("ess", "Lesson 7B: The Justinian Plague", "SS04", "Connect trade routes and disease to the challenges facing Justinian’s empire.", "Connected ports → spread of illness → fewer workers", "Ships linked Byzantine ports to other trading centers.|Rats and their fleas could travel with goods.|Illness reduced the people available to farm, pay taxes and serve in the army.", "The plague bears the emperor’s name because it struck during his reign.");
-addRecall("ess", "Lesson 8: Charlemagne", "SS05", "Charlemagne used local leaders and learning to govern a large empire.", "Ruler → nobles → local duties", "A ruler cannot inspect every road himself.|Local nobles could maintain bridges and forts and provide military service.|Sharing duties helped the ruler manage distant lands.", "Separate winning territory from the ongoing work of governing it.");
-addRecall("ess", "Lesson 9: New Waves of Invaders", "SS06", "Distinguish reasons for travel from what people did after arriving.", "Population growth → land pressure → movement", "Some Scandinavian families had little farmland available.|Travel by sea opened routes to other settlements.|Some groups raided, while others traded or settled.", "A raid is a sudden attack. Settlement means staying to build a community.");
-addRecall("ess", "Lesson 11: Explorers & Traders – Viking Vessels", "SS08", "Match a vessel’s design to its job and trace voyages across the North Atlantic.", "Norway → Iceland → Greenland → North America", "A wide cargo boat can carry goods.|A shallow longship can travel up rivers and approach a shore.|Different voyages called for different designs.", "Distinguish Erik the Red’s Greenland settlement from Leif Erikson’s voyage to Vinland.");
-addRecall("ess", "Lesson 1: Setting the Stage of Exploration", "SS09", "Explain why European rulers wanted sea routes to Asian trade centers.", "Demand for spices → high prices → search for sea routes", "Luxury goods passed through several traders.|Each stage could add to the price paid in Europe.|A direct route offered merchants a way to buy closer to the source.", "Separate the motive for a voyage from the tools that made it possible.");
-addRecall("ess", "Lesson 2: Portugal Takes the Lead", "SS10", "Portugal supported mapmaking, ship design and journeys around Africa.", "Sagres → southern Africa → India", "Prince Henry supported navigation and shipbuilding.|Dias rounded the southern tip of Africa.|Da Gama later reached India by sea around Africa.", "Distinguish the sponsor of exploration from the sailors who made the voyages.");
-addRecall("ess", "Lesson 3: Spain & Portugal Explore the World", "SS11", "Compare the directions explorers sailed with the places they reached.", "Portugal → around Africa / Spain → west across the Atlantic", "Columbus sailed west for Spain in 1492 seeking a route to Asia.|He reached islands in the Caribbean where people already lived.|His intended destination differed from his actual landfall.", "Use a map to check where the ship ended up, even if the explorer believed otherwise.");
-addRecall("english", "The Boy Who Invented TV", "EN01", "Track how Philo uses ordinary observations to solve technical problems.", "Observation → design → invention", "Picture a field plowed in parallel rows.|Philo imagined breaking an image into lines and scanning them in order.|The field helps explain his idea for electronic television.", "Connect each event to what Philo learned from it.");
-addRecall("english", "Lions No Match for Young Boy and His Invention", "EN02", "Follow Richard’s tests and the observation that changed his plan.", "Problem → failed attempt → new clue", "Richard needs to protect cattle from lions.|A still scarecrow soon stops working. Moving lights seem more effective.|Flashing lights imitate someone walking around the enclosure.", "Use the result of each test to explain why the next design changed.");
-addRecall("english", "3D Printing", "EN03", "Use context to distinguish what is made, how it is made and how well it works.", "Replicate → make a copy / Efficacy → how well it works", "A lab prints a copy of a model hand.|Making another matching model illustrates replication.|Testing how well the hand grips an object checks its efficacy.", "Sterile describes freedom from microorganisms. It says nothing about how well a device works.");
-addRecall("english", "The Wanderer", "EN04", "Compare the voices in the sailing journals. Look for what each narrator notices and feels.", "Sophie’s account ↔ Cody’s log", "Sophie describes how the watches blur her sense of time.|Cody’s playful name for his journal reveals a different attitude.|The two voices give different views of one journey.", "Check who is writing before using “I” as evidence.");
-addRecall("english", "C.1 Identify the author's purpose", "EN05", "Find what the author wants a reader to learn, feel or do.", "Inform / Persuade / Entertain", "“Join the library today and discover new worlds!”|The writer asks you to take action.|The main purpose is to persuade.", "A persuasive text can include facts. Decide what those facts are doing.");
-addRecall("english", "Literary elements", "EN06", "Track who wants something, what blocks them and what changes.", "Character → conflict → resolution", "Nora wants to sing, but she fears an audience.|She rehearses with two friends and finally performs.|Her actions support a theme of building courage through practice.", "The setting tells where and when. The theme is a message about life.");
-addRecall("english", "Figurative language", "EN07", "Identify how a writer creates an image beyond the literal words.", "Simile → like or as / Metaphor → direct comparison", "“The playground was a furnace.”|The writer compares the playground directly to a furnace.|The metaphor suggests intense heat.", "Giving an object a human action, such as a gate complaining, is personification.");
-addRecall("english", "Point of view Point of view in nonfiction", "EN08", "Separate the person telling a nonfiction account from the attitude expressed.", "Speaker → word choice → viewpoint", "“I watched the workers rescue the tree. What a relief!”|The writer witnessed the event and uses first person.|“Relief” shows the writer welcomed the rescue.", "Pronouns identify the speaker. Evaluative words reveal an opinion.");
-addRecall("english", "Text structure", "EN09", "Look at how the main ideas connect across the whole paragraph.", "Cause → effect / Problem → solution", "The school gate was crowded, so the school opened a second entrance.|Identify the difficulty and the action taken to fix it.|The main pattern is problem and solution.", "Dates can signal sequence. Words such as “both” and “unlike” can signal comparison.");
-addRecall("english", "Monitor and clarify", "EN10", "Notice exactly where meaning breaks down, then choose a repair strategy.", "Pause → reread → check", "“The trail was steep. We climbed almost straight up.”|Use the second sentence to picture the slope.|Replace “steep” with “rising sharply” and reread.", "If clues fail, check a dictionary. For a confusing paragraph, retell each sentence briefly.");
-addRecall("english", "F.3 Interpret figures of speech", "EN11", "Explain a figure of speech by connecting the image to its context.", "Image → shared quality → meaning", "“My backpack weighed a ton after class.”|A schoolbag could not literally weigh a ton.|The exaggeration stresses how heavy it felt.", "Naming hyperbole is only the first step. Explain its effect.");
-addRecall("english", "W.1 Use Greek and Latin roots as clues to the meanings of words", "EN12", "Split an unfamiliar word into meaningful parts, then check the meaning in context.", "bio = life / graph = write", "In “biography,” find bio and graph.|Combine the roots with the sentence about a real person.|A biography is a written account of someone’s life.", "A root is a clue. Check that the meaning fits the sentence.");
-addRecall("english", "V.3 Words with sub-", "EN13", "The prefix sub- can mean under, below or part of a larger whole.", "sub + marine → under the sea", "A submarine travels beneath the water.|A subheading sits under a larger heading.|Use the base word to decide how “under” applies.", "Read the entire word before selecting a definition.");
-addRecall("english", "Central idea Unseen passages: central idea, details and phrases", "EN14", "Find the idea supported by several details. Express it as a complete sentence.", "Topic + what the text says about it", "A garden supplies vegetables and gives neighbors a place to meet.|Both details show benefits to the community.|Central idea → A shared garden helps a neighborhood in several ways.", "An interesting detail may support only one part of the passage.");
-addRecall("english", "HH.1 Identify common and proper nouns", "EN15", "A common noun names a kind of thing. A proper noun names a specific one.", "city → Cairo / river → the Nile", "“We crossed the river near Cairo.”|River names a type of place. Cairo names one particular city.|Capitalize Cairo even in the middle of a sentence.", "A capital at the start of a sentence does not automatically make a noun proper.");
-addRecall("english", "2.2 Singular, plural and possessive nouns", "EN16", "Decide whether the noun shows a number, ownership or both.", "one cat → two cats / cat’s → cats’", "One cat has a bowl. Write “the cat’s bowl.”|Two cats share a bowl. Write “the cats’ bowl.”|For an irregular plural, write “the children’s books.”", "Ordinary plurals do not need an apostrophe.");
-addRecall("english", "2.3 Subject and object pronouns", "EN17", "Choose a pronoun by its job in the sentence.", "Subject → she, we, they / Object → her, us, them", "“The players thanked Lina.”|The players do the action. Lina receives it.|“They thanked her.”", "After a preposition use an object form, as in “with them.”");
-addRecall("english", "2.1 Nouns with appositives", "EN19", "An appositive is a noun or noun phrase that renames another noun.", "Mina ↔ my neighbor", "“Mina, my neighbor, grows basil.”|Mina and my neighbor refer to the same person.|Commas set off this extra information.", "If the name is essential to identify the person, the commas may be unnecessary.");
-addRecall("english", "JJ.2 Compound subjects and objects with \"I\" and \"me\"", "EN20", "Temporarily remove the other person to decide between I and me.", "I helped / helped me", "“The guide waved to Sam and ___.”|Remove Sam. You would say “waved to me.”|Put Sam back → “The guide waved to Sam and me.”", "Use I in a compound subject, as in “Sam and I waved.”");
-addRecall("english", "GG.8 Identify dependent and independent clauses", "EN21", "A clause has a subject and a verb. An independent clause expresses a complete thought.", "Because rain fell → the match stopped", "“Because rain fell” leaves the reader waiting.|“The match stopped” makes sense on its own.|Join them with a comma after the opening dependent clause.", "A word like because or although can make a complete thought dependent.");
-addRecall("english", "TT.1 Correct capitalization errors", "EN22", "Capitalize names, places, languages, days and the first word of a sentence.", "country → Egypt / language → Arabic", "“on friday, rana visited alexandria.”|Find the first word, day, person and city.|“On Friday, Rana visited Alexandria.”", "Seasons usually stay lowercase unless they begin a sentence or belong to a name.");
-addRecall("english", "S.1 Transitions with conjunctive adverbs", "EN23", "Choose a transition that explains the link between complete ideas.", "Contrast → however / Result → therefore", "“The path was flooded. We turned back.”|The second event is a result of the first.|“The path was flooded. Therefore, we turned back.”", "Use a period or semicolon between independent clauses. A comma alone is too weak.");
-addRecall("english", "Opinion essay", "EN24", "Make a claim, support it with evidence and respond to a different view.", "Claim → reason → evidence → response", "Claim → Our class should grow herbs.|Reason → Students could observe plant growth. Use measurements from a trial as evidence.|Answer a concern about space by suggesting windowsill pots.", "A rebuttal explains why your claim still holds after considering the counterclaim.");
-addRecall("english", "Biography", "EN25", "A biography uses reliable sources to tell a real person’s story and explain why it matters.", "Research → notes → timeline → draft", "Choose one person and ask what shaped their work.|Record dated events and the source for each fact.|Arrange events in order and explain a turning point.", "Keep exact quotations separate from your own notes and credit your sources.");
-addRecall("english", "Words 1 Prefixes il-, im-, in- and ir-", "EN26", "The negative prefix in- changes spelling before certain letters.", "l → il- / r → ir- / b, m, p → im-", "Start with possible. Its first letter is p.|Add im- to form impossible.|Compare legal → illegal and regular → irregular.", "Keep the first letter of the base word. Check that the prefix actually means “not.”");
-addRecall("english", "Words 2 Plurals: -s, -es and f to v", "EN27", "Most plurals add s. Many words ending in a hissing sound add es. Some words ending in f or fe change to ves.", "desk → desks / brush → brushes / leaf → leaves", "One shelf holds a book.|For two, change the f in shelf to v and add es.|Two shelves hold books.", "Some f endings keep the f. One cliff becomes two cliffs.");
-addRecall("english", "3.1 Commonly confused words", "EN28", "Choose the spelling that fits both the meaning and the job of the word.", "affect → influence / effect → result", "“Heat can ___ the paint.” After can, a verb fits.|“Heat can affect the paint.”|“Fading is one effect of heat.” Here effect is a noun.", "For it’s, try replacing it with “it is” or “it has.” Use its for ownership.");
-addRecall("german", "können, wollen oder müssen?", "DE02", "Choose the modal that matches the speaker’s intention.", "können → ability / wollen → wish / müssen → necessity", "“The bus is leaving. We have to hurry.”|A necessity calls for müssen.|Wir müssen uns beeilen.", "A request such as “Kann ich …?” may ask for permission.");
-addRecall("german", "Satzklammer · Satzbau", "DE03", "In a statement the conjugated modal occupies the second position. The infinitive closes the sentence.", "Heute / will / ich / tanzen.", "Start with “Ich will heute tanzen.”|Move heute to the front. Keep will second.|Heute will ich tanzen.", "In a yes-or-no question, move the modal first. Willst du tanzen?");
-addRecall("german", "Teil 1 · Ins Dorf", "DE04", "Track the travelers, their destination and what they want to do.", "Wer? → Wohin? → Warum?", "PB3 and Petra go with Alex.|Ins Dorf means into the village.|Obst und Gemüse kaufen explains their shopping plan.", "A rainbow is something they see. Separate sights from reasons for going.");
-addRecall("german", "Teil 2 · Die Kiste", "DE05", "Find the action and use damit to identify its purpose.", "in die Kiste → damit …", "PB3 and Petra climb into a box.|The clause after damit explains why they hide.|“Damit sie niemand sieht” means so that nobody sees them.", "In the purpose clause, sieht comes at the end.");
-addRecall("german", "Teil 3 · Auf dem Markt", "DE06", "Sort the market list into categories, then check quantities and exceptions.", "Obst → Birnen / Gemüse → Karotten", "Alex buys fruit and vegetables.|“Eine halbe Wassermelone” gives an amount as well as an item.|Halbe tells you he bought half a watermelon.", "If the question contains NICHT, look for an item missing from the list.");
-addRecall("german", "Lesen · Beim Einkaufen", "DE07", "Follow the time words and distinguish a wish from an actual purchase.", "zuerst → dann → an der Kasse", "Yasmin would like strawberries.|The words “keine Erdbeeren” show that they leave them behind.|A wish and a purchase are different events.", "Match a price to the item it describes before using a number as the total.");
-addRecall("german", "Wortschatz", "DE08", "Learn each noun with its article and a category. Say it in a short phrase.", "die Birne → fruit / die Kiste → container", "Picture a pear in a box.|“Die Birne ist in der Kiste.”|The picture links the item to the container.", "German nouns begin with capitals. Learn the dictionary article even when it changes in a sentence.");
-addRecall("german", "Modul 4 · Lektion 1: Kannst du inlineskaten?", "DE09", "Use können for ability and brauchen for the equipment an activity needs.", "Ich kann … / Ich brauche …", "Choose an activity such as Rad fahren.|“Ich kann Rad fahren.”|Name the equipment → “Ich brauche ein Fahrrad.”", "With a masculine object, ein becomes einen, as in einen Ball.");
-addRecall("german", "Modul 4 · Lektion 2: Wohin fährst du in Urlaub?", "DE10", "Use a destination phrase for where you are going and a time phrase for when.", "Wohin? → ans Meer / Wann? → im Juli", "“Wir fahren im Juli ans Meer.”|Im Juli gives the month. Ans Meer gives the destination.|Add a weather detail → “Es ist sonnig.”", "Wo asks about a location. Wohin asks about movement toward a place.");
-addRecall("german", "Modul 4 · Lektion 3: Alles Gute zum Geburtstag!", "DE11", "Use werden for turning an age. Use für with an accusative pronoun when giving a gift.", "Wer wird …? / Für wen …?", "“Lina wird zwölf.” She is turning twelve.|“Das Geschenk ist für Lina.”|Replace Lina with a pronoun → “Es ist für sie.”", "Use am before a specific birthday date and im before a month.");
-addRecall("german", "Modul 5 · Lektion 1: Krank, gesund, ungesund", "DE12", "Use tut for one aching body part and tun for more than one.", "der Kopf → tut weh / die Füße → tun weh", "“Mein Arm tut mir weh.”|Change one arm to both arms.|“Meine Arme tun mir weh.”", "The body part determines the verb. Mir tells whose body hurts.");
-addRecall("german", "Activities &amp; Sports", "DE13", "Pair each activity with its usual verb. Some sports need only one verb.", "Tennis spielen / Rad fahren / schwimmen", "Choose a sport played with a ball.|“Ich spiele Fußball.”|For swimming use “Ich schwimme.”", "When naming a hobby, keep the whole phrase together.");
-addRecall("german", "Dialogue &amp; Word Order", "DE14", "Build the question to fit the answer, then check the verb position.", "Was spielst du? ↔ Ich spiele Tennis.", "To ask for information, start with a question word.|For a yes-or-no question, start with the conjugated verb.|“Spielst du Tennis?”", "Match du with spielst and ich with spiele.");
-addRecall("german", "Modal Verbs &amp; Infinitives", "DE15", "Only the modal changes with the subject. The action verb stays in its infinitive form.", "Sie will … lernen. / Wir wollen … lernen.", "“Mia will schwimmen lernen.”|Replace Mia with wir and change the modal.|“Wir wollen schwimmen lernen.”", "Keep lernen at the end even when the sentence has several verbs.");
-addRecall("german", "Equipment &amp; Vocabulary", "DE16", "Match the equipment to the sport, then choose the correct object article.", "der Ball → einen Ball / das Brett → ein Brett", "“Ich will surfen.”|The equipment is das Surfbrett.|“Ich brauche ein Surfbrett.”", "Plural equipment can stand without ein, as in “Ich brauche Skier.”");
-addRecall("german", "Favourite Hobby", "DE17", "Describe a hobby with the activity, when you do it and what you need.", "Was? → Wann? → Was brauchst du?", "“Ich spiele gern Tennis.”|“Am Samstag spiele ich mit Freunden.”|“Ich brauche einen Tennisschläger.”", "Gern tells what you like doing. Put the conjugated verb second in a statement.");
-addRecall("german", "Possessive Articles", "DE18", "Choose the stem from the owner. Choose its ending from the noun’s gender, number and case.", "ich → mein / du → dein / wir → unser", "“Das ist mein Ball.” Ball is masculine.|After suchen the ball is the direct object.|“Ich suche meinen Ball.”", "With a feminine noun, use meine in both “meine Tasche” and “Ich suche meine Tasche.”");
-addRecall("german", "Modul 4 – Test: Sport", "DE19", "Combine reading clues about a sport with modal position and equipment vocabulary.", "Sport → action → equipment", "“Tom möchte am Freitag Fußball spielen.”|Find the time and the final infinitive.|The equipment fits the sport → “Er braucht einen Ball.”", "Check the entire sentence before choosing an option that contains a familiar sport.");
-addRecall("german", "Time &amp; Travel Prepositions", "DE20", "Choose a time preposition by the size of the time unit. Read destination phrases as chunks.", "um 8 Uhr / am Montag / im Mai", "Start with the month → “Im Mai …”|Add a journey to the mountains.|“Im Mai fahren wir in die Berge.”", "Use am Morgen but in der Nacht. Learn the whole phrase.");
-addRecall("german", "Weather Vocabulary", "DE21", "Weather can use sein plus an adjective or a verb on its own.", "Es ist windig. / Es regnet.", "For “cloudy,” choose the adjective bewölkt.|Add ist → “Es ist bewölkt.”|For snow, use the verb → “Es schneit.”", "Avoid adding ist before a conjugated weather verb.");
-addRecall("german", "W-Questions &amp; Holiday", "DE22", "The question word tells you what kind of detail to supply.", "Wer → person / Wann → time / Wohin → destination", "“Wohin fährst du?” asks for a place you are traveling to.|“Ich fahre nach Berlin.”|“Warum?” instead asks for a reason.", "Do not answer a destination question with only a month.");
-addRecall("german", "Holiday Test", "DE23", "Read a holiday description in three parts. Identify time, destination and weather.", "im Winter → in die Berge → kalt", "“Im Winter reisen wir in die Berge.”|The first phrase tells when. The second tells where to.|“Dort ist es kalt” adds the weather.", "Check the particular trip in the text before relying on a seasonal assumption.");
-addRecall("german", "Years, Professions &amp; Objects", "DE24", "Group vocabulary by function. Split a year into pronounceable parts.", "1996 → neunzehnhundert + sechsundneunzig", "For 1996, begin with nineteen hundred.|Say the units before the tens in 96.|neunzehnhundertsechsundneunzig", "For years such as 2008, use zweitausendacht. Capitalize job and object nouns.");
-addRecall("german", "The Verb Werden", "DE25", "Use werden to describe becoming something or reaching a new age.", "ich werde / du wirst / er wird / wir werden", "“Wie alt wirst du?” asks how old you will turn.|Change the subject to ich.|“Ich werde zwölf.”", "For your current age, say “Ich bin zwölf.”");
-addRecall("german", "Sollen &amp; Imperative", "DE26", "Use sollen for advice or an instruction. Use the imperative for a direct command.", "Du sollst kommen. → Komm!", "Start with the infinitive machen.|For one friend, use the stem and leave out du.|“Mach die Tür zu!”", "For several friends use the ihr form without ihr, as in “Kommt!”");
-addRecall("german", "Birthday &amp; Accusative Pronouns", "DE27", "Say a date with am. Use the accusative after für.", "ich → mich / du → dich / er → ihn", "“Ich habe am dritten Mai Geburtstag.”|“Ist die Karte für Max?” asks about the recipient.|Replace Max → “Ja, sie ist für ihn.”", "The person receiving a gift may be different from the person speaking.");
-addRecall("german", "Health &amp; Body Parts", "DE28", "Group body parts with singular and plural forms, then connect them to a symptom.", "der Fuß → die Füße / das Bein → die Beine", "“Mein Fuß tut weh.” One foot hurts.|Change the noun to its plural.|“Meine Füße tun weh.”", "Keep the umlaut in Füße. A symptom such as Husten is different from a body part.");
-addRecall("german", "Health Dialogues &amp; Grammar", "DE29", "Recognize the person in the question before choosing a reply.", "Wie geht es dir? ↔ Mir geht es gut.", "A friend asks how you feel.|Reply with mir when talking about yourself.|“Mir geht es heute besser.”", "Dir addresses one friend. Ihnen is the polite form in “Wie geht es Ihnen?”");
-addRecall("german", "Reading Comprehension – Daniela", "DE30", "Keep the people separate. Use comparison words to link facts in the passage.", "Daniela ist zwei Jahre älter als Simona.", "The story gives Daniela’s age and says Simona is younger.|Jünger tells you to subtract the age gap to find Simona’s age.|Check that the younger sister has the smaller age.", "Separate where someone comes from, where they go to school and which language they speak.");
-addRecall("german", "Symptoms &amp; Body Parts", "DE31", "Choose the verb pattern that fits the symptom or feeling.", "Ich habe … / Ich fühle mich …", "Use a noun such as Husten after habe.|“Ich habe Husten.”|For a feeling use “Ich fühle mich müde.”", "Remember mich with ich fühle mich. Do not use it after habe.");
-addRecall("german", "By School – W2 HW G6", "DE32", "Check meaning first, then match the modal ending to the subject and place the action last.", "Meaning → subject → infinitive", "The speaker says a group has to leave now.|Necessity suggests müssen and the subject is wir.|“Wir müssen jetzt gehen.”", "For a question, move müssen to the front. “Müssen wir jetzt gehen?”");
+addRecall("science", "Unit 4 · Lesson 2: Chemical Equations & Conservation of Mass", "SC02",
+  "A balanced equation has the same number of atoms of each element on both sides.",
+  "2H₂ + O₂ → 2H₂O",
+  "Count the atoms on the left. Two pairs of H give 4 H, and one pair of O gives 2 O.|Count the right side. Two water molecules contain 4 H and 2 O.|Both totals match. Mass is conserved.",
+  "Adjust whole-molecule coefficients instead.",
+  ["Sides:Reactants are left of the arrow and products are right.","Subscripts:H₂O has two hydrogen atoms and one oxygen atom per molecule.","Coefficients:2H₂O doubles both counts, giving four H and two O.","System:Count escaped gas when comparing total mass before and after a reaction."],
+  "Each element has the same count on both sides, even though the molecules have changed.",
+  "Changing H₂O to H₂O₂ to balance oxygen");
+addRecall("science", "Unit 4 · Lesson 3: Thermal Energy & Chemical Processes", "SC03",
+  "Heat moves from warmer to cooler objects. Track energy from the point of view of the system.",
+  "Endothermic → heat in / Exothermic → heat out",
+  "Choose the contents of a cold pack as the system.|As they dissolve, they absorb heat from the surroundings.|The surroundings cool. This process is endothermic.",
+  "Track thermal energy entering the pack.",
+  ["Boundary:Identify the system before tracking energy entering or leaving it.","Direction:Heat flows from warmer to cooler objects.","Transfer:Contact suggests conduction, moving fluid suggests convection and light can transfer energy by radiation.","Processes:Endothermic changes absorb energy. Exothermic changes release it."],
+  "The dissolving material gains energy from your hand, so your hand feels cooler.",
+  "Assuming a cold pack releases cold");
+addRecall("science", "Unit 4 · Lesson 4: Unit 4 Review", "SC04",
+  "Follow both the atoms and the energy. A change in the mass on a scale can mean matter crossed the system boundary.",
+  "Closed system → same total mass",
+  "Imagine a reaction that releases gas from a mixture weighing 50 g.|After 3 g of gas escapes, the material left weighs 47 g.|Include the escaped gas. 47 g + 3 g = 50 g.",
+  "Include the material outside the container in your final mass balance.",
+  ["Classify:Cooking an egg forms new substances. Whisking mainly mixes materials.","Balance:Count atoms by element, multiplying subscripts by coefficients.","Rate:Higher temperature can increase effective collisions. Catalysts speed reactions.","Conserve:Look for gas, liquid or energy crossing the boundary before explaining a measured change."],
+  "The missing three grams were weighed at first and then left as gas.",
+  "Claiming mass vanished");
+addRecall("ess", "Lesson 5: Roman Empire", "SS01",
+  "Trace how competing leaders changed the way Rome was ruled.",
+  "44 BCE → 31 BCE → 27 BCE",
+  "Caesar’s assassination led to civil war.|Octavian defeated Antony and Cleopatra at Actium.|Octavian became Augustus, the first Roman emperor.",
+  "Earlier BCE dates have larger numbers.",
+  ["Sequence:Caesar’s assassination in 44 BCE triggered another struggle for power.","Alliances:Antony joined Cleopatra against Octavian.","Turning point:The naval battle at Actium in 31 BCE broke their challenge.","Government:Octavian took the title Augustus in 27 BCE as power shifted to one ruler."],
+  "Octavian’s victory removed rivals and helped him concentrate political power.",
+  "Putting 44 BCE after 31 BCE");
+addRecall("ess", "Lesson 6: The Decline of the Roman Empire", "SS02",
+  "Connect the size of the empire to the cost of protecting and supplying it.",
+  "Long borders → more troops → higher costs",
+  "Imagine a frontier far from Rome.|Moving soldiers and food takes time and money.|Pressure on taxes and supplies can weaken an empire.",
+  "Connect outside pressure with internal weaknesses.",
+  ["Territory:Rome’s great extent around 117 CE made communications difficult.","Defense:Distant frontiers required soldiers, supplies and transport.","Taxes:Supporting armies and government put pressure on taxpayers.","Food:Disrupted transport could leave cities short of food even when crops grew elsewhere."],
+  "The same distances that slowed military support also made moving food expensive.",
+  "Blaming one invasion alone");
+addRecall("ess", "Lesson 7: Large Forces at Work", "SS03",
+  "Trace how a natural event could affect farming and society far away.",
+  "Less sunlight → cooler seasons → poor harvests",
+  "Some historians link volcanic eruptions to clouds that blocked sunlight.|Shorter growing seasons could reduce the food supply.|Food shortages could make an already strained society less stable.",
+  "Say the eruptions may have contributed.",
+  ["Setting:Germanic groups were moving into western Europe during wider environmental changes.","Cause:Scientists have linked darkened skies to distant volcanic activity.","Mechanism:Less sunlight can lower temperatures and shorten growing seasons.","Impact:Poor harvests can worsen hunger and pressure communities to move."],
+  "Reduced sunlight affects crops before shortages reach families.",
+  "Treating a proposed link as certainty");
+addRecall("ess", "Lesson 7B: The Justinian Plague", "SS04",
+  "Connect trade routes and disease to the challenges facing Justinian’s empire.",
+  "Connected ports → spread of illness → fewer workers",
+  "Ships linked Byzantine ports to other trading centers.|Rats and their fleas could travel with goods.|Illness reduced the people available to farm, pay taxes and serve in the army.",
+  "Justinian was the reigning emperor.",
+  ["Place:Justinian ruled the Byzantine Empire from Constantinople.","Connections:Ships carried people and goods between busy ports.","Spread:Rats and fleas are one explanation for disease following trade routes.","Consequences:Deaths reduced workers, soldiers and tax income needed for expansion."],
+  "The same connections that enabled trade also allowed disease to travel.",
+  "Mistaking the name for a cause");
+addRecall("ess", "Lesson 8: Charlemagne", "SS05",
+  "Charlemagne used local leaders and learning to govern a large empire.",
+  "Ruler → nobles → local duties",
+  "A ruler cannot inspect every road himself.|Local nobles could maintain bridges and forts and provide military service.|Sharing duties helped the ruler manage distant lands.",
+  "Look for roads, laws and education too.",
+  ["Expansion:Charlemagne brought many territories under Frankish rule.","Government:Nobles managed local work and provided military support.","Learning:Schools and the study of law helped train officials.","Authority:The imperial coronation in 800 CE linked kingship and the Church."],
+  "Local responsibility extended the ruler’s reach beyond places he could visit.",
+  "Equating conquest with effective rule");
+addRecall("ess", "Lesson 9: New Waves of Invaders", "SS06",
+  "Distinguish reasons for travel from what people did after arriving.",
+  "Population growth → land pressure → movement",
+  "Some Scandinavian families had little farmland available.|Travel by sea opened routes to other settlements.|Some groups raided, while others traded or settled.",
+  "Check whether the account describes attack, exchange or settlement.",
+  ["Timing:Attacks began even before Charlemagne died in 814 CE.","Origins:Vikings came from Scandinavia. Raiders also approached Europe from other directions.","Pressure:A growing population competed for limited farmland.","Choices:A raid took goods quickly, while trade and settlement created lasting connections."],
+  "Land pressure helps explain departure but cannot predict every traveler’s purpose.",
+  "Calling every voyage a raid");
+addRecall("ess", "Lesson 11: Explorers & Traders – Viking Vessels", "SS08",
+  "Match a vessel’s design to its job and trace voyages across the North Atlantic.",
+  "Norway → Iceland → Greenland → North America",
+  "A wide cargo boat can carry goods.|A shallow longship can travel up rivers and approach a shore.|Different voyages called for different designs.",
+  "Link Erik to Greenland and Leif to Vinland.",
+  ["Design:Shallow draft helped ships move along rivers and near beaches.","Purpose:A cargo vessel needed room for goods. A raiding ship needed speed.","Navigation:Sailors used features of the sky, sea and coast to judge direction.","Evidence:Remains in Newfoundland support accounts of Norse voyages beyond Greenland."],
+  "A shallow hull needs less water beneath it, allowing travel far inland.",
+  "Giving Leif credit for settling Greenland");
+addRecall("ess", "Lesson 1: Setting the Stage of Exploration", "SS09",
+  "Explain why European rulers wanted sea routes to Asian trade centers.",
+  "Demand for spices → high prices → search for sea routes",
+  "Luxury goods passed through several traders.|Each stage could add to the price paid in Europe.|A direct route offered merchants a way to buy closer to the source.",
+  "Demand explains why, the vessel explains how.",
+  ["Demand:Wealthy Europeans sought spices, silks and other Asian goods.","Cost:Several intermediaries handled goods along existing routes.","Politics:The Ottoman capture of Constantinople in 1453 changed control of a trading center.","Technology:Improved maps, navigation instruments and ships supported longer voyages."],
+  "Direct trade could reduce the number of merchants adding to prices.",
+  "Treating a caravel as a motive");
+addRecall("ess", "Lesson 2: Portugal Takes the Lead", "SS10",
+  "Portugal supported mapmaking, ship design and journeys around Africa.",
+  "Sagres → southern Africa → India",
+  "Prince Henry supported navigation and shipbuilding.|Dias rounded the southern tip of Africa.|Da Gama later reached India by sea around Africa.",
+  "Separate sponsorship from da Gama’s voyage.",
+  ["Support:Prince Henry gathered navigators, shipbuilders and mapmakers at Sagres.","Tools:Caravels and navigation instruments supported longer voyages.","Route:Dias rounded southern Africa before da Gama continued to India.","Outcome:Portuguese ships connected Atlantic and Indian Ocean trade by sea."],
+  "Each voyage extended knowledge of the route used by later crews.",
+  "Saying Henry himself sailed to India");
+addRecall("ess", "Lesson 3: Spain & Portugal Explore the World", "SS11",
+  "Compare the directions explorers sailed with the places they reached.",
+  "Portugal → around Africa / Spain → west across the Atlantic",
+  "Columbus sailed west for Spain in 1492 seeking a route to Asia.|He reached islands in the Caribbean where people already lived.|His intended destination differed from his actual landfall.",
+  "Identify whose perspective an account presents.",
+  ["Goal:Columbus hoped sailing west would reach Asia.","Sponsor:Spain backed his 1492 expedition, while Portuguese voyages followed Africa.","Landfall:The fleet reached Caribbean islands already inhabited by Indigenous people.","Interpretation:Later explorers recognized the lands were distinct from Asia. Vespucci’s name inspired “America.”"],
+  "A map of the Caribbean places the landfall far from the intended Asian destination.",
+  "Calling the islands uninhabited discoveries");
+addRecall("english", "The Boy Who Invented TV", "EN01",
+  "Track how Philo uses ordinary observations to solve technical problems.",
+  "Observation → design → invention",
+  "Picture a field plowed in parallel rows.|Philo imagined breaking an image into lines and scanning them in order.|The field helps explain his idea for electronic television.",
+  "It was the clue that suggested a design.",
+  ["Curiosity:Philo drew machinery to understand how its parts worked.","Practical problem:A motor could replace the repeated effort of working a washing lever.","Inspiration:Parallel furrows helped him picture an image as separate lines.","Inference:Connect the farm observation to scanning a picture one line at a time."],
+  "The lines share an ordered pattern, which explains how the field inspired the invention.",
+  "Calling the field the invention");
+addRecall("english", "Lions No Match for Young Boy and His Invention", "EN02",
+  "Follow Richard’s tests and the observation that changed his plan.",
+  "Problem → failed attempt → new clue",
+  "Richard needs to protect cattle from lions.|A still scarecrow soon stops working. Moving lights seem more effective.|Flashing lights imitate someone walking around the enclosure.",
+  "Compare a steady fire with changing lights.",
+  ["Conflict:Richard had to protect cattle without harming lions.","Failed attempts:Fires improved visibility and a stationary scarecrow soon stopped working.","Observation:Moving with a flashlight seemed to keep lions away.","Solution:Flashing bulbs made the enclosure look guarded by a moving person."],
+  "The changing light copied movement even while Richard was away.",
+  "Saying any light worked");
+addRecall("english", "3D Printing", "EN03",
+  "Use context to distinguish what is made, how it is made and how well it works.",
+  "Replicate → make a copy / Efficacy → how well it works",
+  "A lab prints a copy of a model hand.|Making another matching model illustrates replication.|Testing how well the hand grips an object checks its efficacy.",
+  "Cleanliness and performance need separate evidence.",
+  ["Process:Replicate means make a close copy. Integrate means combine parts into a whole.","Medical terms:An artery carries blood away from the heart. The abdomen contains digestive organs.","Devices:A prosthesis replaces a missing body part. Sterile describes freedom from microorganisms.","Evaluation:Efficacy concerns effectiveness. Liability concerns responsibility."],
+  "Making two identical models tests copying, but gripping objects tests performance.",
+  "Calling an effective device sterile");
+addRecall("english", "The Wanderer", "EN04",
+  "Compare the voices in the sailing journals. Look for what each narrator notices and feels.",
+  "Sophie’s account ↔ Cody’s log",
+  "Sophie describes how the watches blur her sense of time.|Cody’s playful name for his journal reveals a different attitude.|The two voices give different views of one journey.",
+  "Check the journal heading first.",
+  ["Narrators:Sophie and Cody each describe events in first person.","Character:Sophie’s contrasting moods explain why different descriptions can fit her.","Voyage:Night watches disrupt normal time cues. The trial sail tests the boat and crew.","Stories:Separate events aboard the boat from the older events in Bompie’s stories."],
+  "The shared voyage stays the same while each writer’s choice of detail reveals a different concern.",
+  "Assuming every “I” is Sophie");
+addRecall("english", "C.1 Identify the author's purpose", "EN05",
+  "Find what the author wants a reader to learn, feel or do.",
+  "Inform / Persuade / Entertain",
+  "“Join the library today and discover new worlds!”|The writer asks you to take action.|The main purpose is to persuade.",
+  "Check whether the statistic supports a request.",
+  ["Inform:Facts or steps help the reader understand a topic or process.","Persuade:A recommendation asks the reader to agree or act.","Entertain:Characters, surprises and humor can make enjoyment the main aim.","Mixed purpose:Ask what the details collectively push the reader to do."],
+  "“Join” is an invitation to act, so the writer wants a response.",
+  "Choosing inform because a text gives a statistic");
+addRecall("english", "Literary elements", "EN06",
+  "Track who wants something, what blocks them and what changes.",
+  "Character → conflict → resolution",
+  "Nora wants to sing, but she fears an audience.|She rehearses with two friends and finally performs.|Her actions support a theme of building courage through practice.",
+  "Explain what the story suggests about courage.",
+  ["Setting:Time and place can limit a character’s choices.","Conflict:A struggle can be internal, such as fear, or external, such as a rival.","Plot:Follow rising tension to a turning point and its consequences.","Theme:State a message the character’s choices support."],
+  "Nora performs after rehearsing, linking her action to her growing confidence.",
+  "Giving “courage” alone as a theme");
+addRecall("english", "Figurative language", "EN07",
+  "Identify how a writer creates an image beyond the literal words.",
+  "Simile → like or as / Metaphor → direct comparison",
+  "“The playground was a furnace.”|The writer compares the playground directly to a furnace.|The metaphor suggests intense heat.",
+  "“I like music” expresses a preference.",
+  ["Simile:A comparison uses like or as to link unlike things.","Metaphor:One thing is described as another to highlight a shared quality.","Personification:A nonhuman thing acts like a person.","Connotation:Two nearly identical meanings can give different feelings, such as curious and nosy."],
+  "The intense heat is the shared quality that makes the comparison work.",
+  "Calling every use of like a simile");
+addRecall("english", "Point of view Point of view in nonfiction", "EN08",
+  "Separate the person telling a nonfiction account from the attitude expressed.",
+  "Speaker → word choice → viewpoint",
+  "“I watched the workers rescue the tree. What a relief!”|The writer witnessed the event and uses first person.|“Relief” shows the writer welcomed the rescue.",
+  "Check who spoke the quotation.",
+  ["First person:I or we can mark an account by a participant.","Third person:Names and third-person pronouns can describe others’ experiences.","Attitude:Words of approval or disappointment show how the writer feels.","Text features:Captions, diagrams and sidebars may add facts outside the main account."],
+  "The pronoun identifies a witness and the word relief reveals that witness’s reaction.",
+  "Using a quoted “I” to identify the author");
+addRecall("english", "Text structure", "EN09",
+  "Look at how the main ideas connect across the whole paragraph.",
+  "Cause → effect / Problem → solution",
+  "The school gate was crowded, so the school opened a second entrance.|Identify the difficulty and the action taken to fix it.|The main pattern is problem and solution.",
+  "Ask whether the second idea solves a difficulty.",
+  ["Sequence:Time words or numbered steps show order.","Cause and effect:One event produces a result.","Problem and solution:A difficulty leads to an attempt to fix it.","Comparison:Similarities and differences are organized around shared features."],
+  "The second entrance was added specifically to address crowding.",
+  "Choosing cause and effect from “so” alone");
+addRecall("english", "Monitor and clarify", "EN10",
+  "Notice exactly where meaning breaks down, then choose a repair strategy.",
+  "Pause → reread → check",
+  "“The trail was steep. We climbed almost straight up.”|Use the second sentence to picture the slope.|Replace “steep” with “rising sharply” and reread.",
+  "Substitute the meaning and check the whole sentence.",
+  ["Monitor:Pause when a sentence no longer fits what came before.","Word meaning:Try nearby descriptions, examples or a familiar root.","Sentence meaning:Reread slowly and connect each pronoun to its noun.","Paragraph meaning:Retell the main point, then check details or use a reference."],
+  "Climbing almost straight up describes the slope and makes steep understandable.",
+  "Guessing from one familiar word");
+addRecall("english", "F.3 Interpret figures of speech", "EN11",
+  "Explain a figure of speech by connecting the image to its context.",
+  "Image → shared quality → meaning",
+  "“My backpack weighed a ton after class.”|A schoolbag could not literally weigh a ton.|The exaggeration stresses how heavy it felt.",
+  "Describe the feeling the comparison conveys.",
+  ["Find the image:Identify the two things being compared or the impossible claim.","Select a trait:A drum may suggest rhythm, loudness or pounding depending on context.","Exaggeration:An extreme number often signals emphasis.","Paraphrase:Replace an idiom with a meaning that fits the event."],
+  "A ton is implausible for a schoolbag, which signals deliberate exaggeration.",
+  "Interpreting a pounding heart as a literal instrument");
+addRecall("english", "W.1 Use Greek and Latin roots as clues to the meanings of words", "EN12",
+  "Split an unfamiliar word into meaningful parts, then check the meaning in context.",
+  "bio = life / graph = write",
+  "In “biography,” find bio and graph.|Combine the roots with the sentence about a real person.|A biography is a written account of someone’s life.",
+  "Add auto to distinguish a self-written life story.",
+  ["Life and earth:Bio suggests life and geo suggests earth.","Distance and size:Tele suggests distance and micro suggests something small.","Actions:Graph relates to writing, scope to looking and tract to pulling.","Combine:In autobiography, auto adds the idea of self."],
+  "Writing about a person’s life connects graph with bio.",
+  "Using only the first root");
+addRecall("english", "V.3 Words with sub-", "EN13",
+  "The prefix sub- can mean under, below or part of a larger whole.",
+  "sub + marine → under the sea",
+  "A submarine travels beneath the water.|A subheading sits under a larger heading.|Use the base word to decide how “under” applies.",
+  "Identify what the base word names.",
+  ["Location:A submarine operates beneath the sea.","Level:Subzero means below zero on a temperature scale.","Hierarchy:A subgroup is a smaller unit within a larger group.","Position:Subtitles typically appear below the image or near its lower edge."],
+  "The base tells whether the prefix describes physical position or rank.",
+  "Translating every sub- as underwater");
+addRecall("english", "Central idea Unseen passages: central idea, details and phrases", "EN14",
+  "Find the idea supported by several details. Express it as a complete sentence.",
+  "Topic + what the text says about it",
+  "A garden supplies vegetables and gives neighbors a place to meet.|Both details show benefits to the community.|Central idea → A shared garden helps a neighborhood in several ways.",
+  "Look for an idea broad enough to cover both.",
+  ["Topic:Name the broad subject in a few words.","Main point:Explain what the author says about that subject.","Evidence:Find details from different parts of the passage that support the point.","Phrase meaning:Use the surrounding sentences to test a paraphrase."],
+  "Both food and social contact are benefits, so the statement covers both details.",
+  "Choosing a single benefit as the main idea");
+addRecall("english", "HH.1 Identify common and proper nouns", "EN15",
+  "A common noun names a kind of thing. A proper noun names a specific one.",
+  "city → Cairo / river → the Nile",
+  "“We crossed the river near Cairo.”|River names a type of place. Cairo names one particular city.|Capitalize Cairo even in the middle of a sentence.",
+  "Move the word to the middle and check.",
+  ["Type:A common noun names a category such as museum.","Specific name:A proper noun identifies a particular person, place or institution.","Several words:Keep the significant parts of a full name together, as in Red Sea.","Context:The same place can be called the city or Cairo."],
+  "The city name identifies one place, while river could apply to many waterways.",
+  "Treating the first capital in a sentence as proof");
+addRecall("english", "2.2 Singular, plural and possessive nouns", "EN16",
+  "Decide whether the noun shows a number, ownership or both.",
+  "one cat → two cats / cat’s → cats’",
+  "One cat has a bowl. Write “the cat’s bowl.”|Two cats share a bowl. Write “the cats’ bowl.”|For an irregular plural, write “the children’s books.”",
+  "Children is already plural, so use children’s.",
+  ["Number:Children and mice are already plural. Deer can be singular or plural.","One owner:Add ’s to a singular noun, as in the child’s coat.","Regular plural owner:Add only an apostrophe after plural s, as in players’ bags.","Irregular plural owner:Add ’s to a plural without final s, as in women’s shoes."],
+  "Cats already ends in plural s, so add only an apostrophe. Children has no final s, so add ’s.",
+  "Writing childrens’");
+addRecall("english", "2.3 Subject and object pronouns", "EN17",
+  "Choose a pronoun by its job in the sentence.",
+  "Subject → she, we, they / Object → her, us, them",
+  "“The players thanked Lina.”|The players do the action. Lina receives it.|“They thanked her.”",
+  "Ask whom the players thanked and use an object form.",
+  ["Subject:I, he, she, we and they can perform the action.","Object:Me, him, her, us and them can receive an action or follow a preposition.","Antecedent:Match the noun’s number and intended meaning.","Linking verb:In the formal patterns practiced here, use a subject form after be to rename the subject."],
+  "Use “they” for the players because they act. Use “her” for Lina because she receives the action.",
+  "Choosing she after thanked");
+addRecall("english", "2.1 Nouns with appositives", "EN19",
+  "An appositive is a noun or noun phrase that renames another noun.",
+  "Mina ↔ my neighbor",
+  "“Mina, my neighbor, grows basil.”|Mina and my neighbor refer to the same person.|Commas set off this extra information.",
+  "Look for another noun phrase that renames the first.",
+  ["Rename:Both noun phrases must refer to the same person or thing.","Extra detail:Use paired commas around a removable phrase in the middle.","Essential detail:Keep a name without commas when it identifies which person you mean.","Position:An appositive can come before the noun it identifies."],
+  "Removing the extra description leaves “Mina grows basil,” with the same named subject.",
+  "Calling a describing adjective an appositive");
+addRecall("english", "JJ.2 Compound subjects and objects with \"I\" and \"me\"", "EN20",
+  "Temporarily remove the other person to decide between I and me.",
+  "I helped / helped me",
+  "“The guide waved to Sam and ___.”|Remove Sam. You would say “waved to me.”|Put Sam back → “The guide waved to Sam and me.”",
+  "Between takes objects, so write “between you and me.”",
+  ["Doer:Use I when the pair performs the verb.","Receiver:Use me when the action affects the pair.","Preposition:After to, for, with or between, choose the object form.","Removal test:Temporarily take out the partner and the conjunction."],
+  "To still governs the pronoun when Sam is removed, so me stays correct.",
+  "Writing “between you and I”");
+addRecall("english", "GG.8 Identify dependent and independent clauses", "EN21",
+  "A clause has a subject and a verb. An independent clause expresses a complete thought.",
+  "Because rain fell → the match stopped",
+  "“Because rain fell” leaves the reader waiting.|“The match stopped” makes sense on its own.|Join them with a comma after the opening dependent clause.",
+  "It has no subject and verb, so it is a phrase.",
+  ["Clause test:Find both a subject and a verb.","Independent:A complete thought can stand as a sentence.","Dependent:Because, when and although can turn a clause into an unfinished idea.","Relative clause:Who, which or that can introduce a clause describing a noun."],
+  "Because makes the rain clause depend on a main clause that supplies the result.",
+  "Calling “after lunch” a clause");
+addRecall("english", "TT.1 Correct capitalization errors", "EN22",
+  "Capitalize names, places, languages, days and the first word of a sentence.",
+  "country → Egypt / language → Arabic",
+  "“on friday, rana visited alexandria.”|Find the first word, day, person and city.|“On Friday, Rana visited Alexandria.”",
+  "Lowercase a general category unless it belongs to a proper name.",
+  ["Calendar:Capitalize days, months and holidays. Seasons are usually lowercase.","Names:Capitalize the significant words in specific geographic and institutional names.","Identity:Languages and nationalities take capitals.","Titles:Capitalize a title used before a name, as in Dr. Ali."],
+  "Friday, Rana and Alexandria are names, while On begins the sentence.",
+  "Capitalizing every use of city");
+addRecall("english", "S.1 Transitions with conjunctive adverbs", "EN23",
+  "Choose a transition that explains the link between complete ideas.",
+  "Contrast → however / Result → therefore",
+  "“The path was flooded. We turned back.”|The second event is a result of the first.|“The path was flooded. Therefore, we turned back.”",
+  "End the first sentence or use a semicolon.",
+  ["Contrast:However introduces a different or unexpected idea.","Consequence:Therefore and consequently introduce results.","Addition:Moreover adds another supporting point.","Punctuation:Between independent clauses, put a period or semicolon before the transition and usually a comma after."],
+  "The flood explains the decision to turn back, so a result word fits.",
+  "Joining two sentences with only a comma before however");
+addRecall("english", "Opinion essay", "EN24",
+  "Make a claim, support it with evidence and respond to a different view.",
+  "Claim → reason → evidence → response",
+  "Claim → Our class should grow herbs.|Reason → Students could observe plant growth. Use measurements from a trial as evidence.|Answer a concern about space by suggesting windowsill pots.",
+  "Supply observations or data a reader can check.",
+  ["Claim:Make a position clear enough for someone to disagree.","Support:A reason explains why. Evidence provides facts, examples or measurements.","Other side:Present a fair counterclaim, then answer it with a rebuttal.","Conclusion:Restate the position and suggest what the reader can do."],
+  "Windowsill pots address the specific objection about space, so they strengthen the claim.",
+  "Repeating a claim as evidence");
+addRecall("english", "Biography", "EN25",
+  "A biography uses reliable sources to tell a real person’s story and explain why it matters.",
+  "Research → notes → timeline → draft",
+  "Choose one person and ask what shaped their work.|Record dated events and the source for each fact.|Arrange events in order and explain a turning point.",
+  "Explain what changed because of one event.",
+  ["Research:Choose a real person and a focused question.","Sources:Record where dates, quotations and images came from.","Organization:Order major events and explain how one influenced another.","Revision:Verify facts and match each caption to the event shown."],
+  "A dated sequence lets readers see which experiences came before the achievement.",
+  "Listing dates without importance");
+addRecall("english", "Words 1 Prefixes il-, im-, in- and ir-", "EN26",
+  "The negative prefix in- changes spelling before certain letters.",
+  "l → il- / r → ir- / b, m, p → im-",
+  "Start with possible. Its first letter is p.|Add im- to form impossible.|Compare legal → illegal and regular → irregular.",
+  "Keep the l in legal as well as the l in il-.",
+  ["Before l:Use il- in illegal and illogical.","Before r:Use ir- in irregular and irresponsible.","Before b, m or p:Use im- in imbalance, immobile and imperfect.","Meaning:In- can mean not, as in inaudible, but indent does not mean “not dent.”"],
+  "The initial p calls for im-, while the base spelling stays intact.",
+  "Dropping one l from illegal");
+addRecall("english", "Words 2 Plurals: -s, -es and f to v", "EN27",
+  "Most plurals add s. Many words ending in a hissing sound add es. Some words ending in f or fe change to ves.",
+  "desk → desks / brush → brushes / leaf → leaves",
+  "One shelf holds a book.|For two, change the f in shelf to v and add es.|Two shelves hold books.",
+  "Check which f-ending pattern the word follows.",
+  ["Regular nouns:Add s to words such as books and pianos.","Hissing endings:Add es in boxes, brushes and classes.","Final o:Heroes and potatoes take es, but photos take s.","Final f or fe:Leaves and knives change to ves, while cliffs and sheriffs keep f."],
+  "Shelf belongs to the group that changes f to v before es.",
+  "Writing shelfs by analogy with cliffs");
+addRecall("english", "3.1 Commonly confused words", "EN28",
+  "Choose the spelling that fits both the meaning and the job of the word.",
+  "affect → influence / effect → result",
+  "“Heat can ___ the paint.” After can, a verb fits.|“Heat can affect the paint.”|“Fading is one effect of heat.” Here effect is a noun.",
+  "Expand it first. If “it is” or “it has” fails, try its.",
+  ["Movement:Emigrate means leave a country. Immigrate means enter a new one.","Sequence:Precede means come before. Proceed means continue.","Meaning:Desert names dry land. Dessert is a sweet course.","Word job:Affect often describes an influence. Effect often names its result."],
+  "Can needs a base verb, whereas one introduces a countable result in this example.",
+  "Using it’s for possession");
+addRecall("german", "können, wollen oder müssen?", "DE02",
+  "Choose the modal that matches the speaker’s intention.",
+  "können → ability / wollen → wish / müssen → necessity",
+  "“The bus is leaving. We have to hurry.”|A necessity calls for müssen.|Wir müssen uns beeilen.",
+  "Use müssen when there is no choice.",
+  ["Ability:Use können for a learned skill.","Permission:Kann ich …? can ask whether something is allowed.","Intention:Wollen expresses a plan or strong wish.","Necessity:Müssen signals an obligation or something unavoidable."],
+  "The departure time creates a need to hurry rather than a wish.",
+  "Choosing wollen for a deadline");
+addRecall("german", "Satzklammer · Satzbau", "DE03",
+  "In a statement the conjugated modal occupies the second position. The infinitive closes the sentence.",
+  "Heute / will / ich / tanzen.",
+  "Start with “Ich will heute tanzen.”|Move heute to the front. Keep will second.|Heute will ich tanzen.",
+  "Keep the modal second in Heute will ich.",
+  ["Statement:The conjugated verb occupies position two.","Time first:A time phrase can fill position one, so the subject moves behind the verb.","Question:A yes-or-no question starts with the conjugated verb.","Closing verb:Leave the infinitive at the end even with a destination or time phrase."],
+  "Heute fills the first slot, which pushes ich behind will.",
+  "Writing Heute ich will");
+addRecall("german", "Teil 1 · Ins Dorf", "DE04",
+  "Track the travelers, their destination and what they want to do.",
+  "Wer? → Wohin? → Warum?",
+  "PB3 and Petra go with Alex.|Ins Dorf means into the village.|Obst und Gemüse kaufen explains their shopping plan.",
+  "It describes what they plan to buy.",
+  ["Travelers:Mit Alex means Alex goes along with the others.","Direction:Ins Dorf means into the village. Im Dorf means already there.","Purpose:Wollen … kaufen gives the plan to buy food.","Weather:Die Sonne scheint describes sunshine. Einen Regenbogen names what they see."],
+  "The movement verb gehen and ins together identify a destination.",
+  "Reading wollen as proof of a purchase");
+addRecall("german", "Teil 2 · Die Kiste", "DE05",
+  "Find the action and use damit to identify its purpose.",
+  "in die Kiste → damit …",
+  "PB3 and Petra climb into a box.|The clause after damit explains why they hide.|“Damit sie niemand sieht” means so that nobody sees them.",
+  "Read it as “so that.”",
+  ["Location:Im Dorf establishes where the scene begins.","Movement:In eine Kiste describes moving into a box.","Purpose:Damit introduces the intended result and sends sieht to the end.","Pronouns:Ihnen after hilft refers to the people Alex helps."],
+  "The word niemand explains why the box is useful as a hiding place.",
+  "Treating damit as a sequence word");
+addRecall("german", "Teil 3 · Auf dem Markt", "DE06",
+  "Sort the market list into categories, then check quantities and exceptions.",
+  "Obst → Birnen / Gemüse → Karotten",
+  "Alex buys fruit and vegetables.|“Eine halbe Wassermelone” gives an amount as well as an item.|Halbe tells you he bought half a watermelon.",
+  "Check whether the passage actually names it.",
+  ["Buyer:Alex buys food while the others look out of the box.","Categories:Orangen and Birnen are fruit. Karotten and Zwiebeln are vegetables.","Amount:Eine halbe means half of one item.","Viewpoint:Aus der Kiste gives the place the watchers look out from."],
+  "The word halbe modifies Wassermelone alone, leaving the other quantities unspecified.",
+  "Matching an item just because it is a fruit");
+addRecall("german", "Lesen · Beim Einkaufen", "DE07",
+  "Follow the time words and distinguish a wish from an actual purchase.",
+  "zuerst → dann → an der Kasse",
+  "Yasmin would like strawberries.|The words “keine Erdbeeren” show that they leave them behind.|A wish and a purchase are different events.",
+  "Find the amount linked to the checkout.",
+  ["Order:Zuerst starts the first stop and dann moves the story on.","Wish:Möchte tells what Yasmin would like.","Contrast:Aber can reverse an expectation, as with the expensive cheese.","Price:At the checkout the amount refers to the entire purchase."],
+  "Keine cancels the expected purchase even though Yasmin likes the strawberries.",
+  "Confusing the price of cheese with the whole bill");
+addRecall("german", "Wortschatz", "DE08",
+  "Learn each noun with its article and a category. Say it in a short phrase.",
+  "die Birne → fruit / die Kiste → container",
+  "Picture a pear in a box.|“Die Birne ist in der Kiste.”|The picture links the item to the container.",
+  "Learn die Kiste alongside the location phrase.",
+  ["Place:Das Dorf is a village, das Zimmer a room and der Garten a garden.","Weather:Der Regenbogen is a rainbow. Es regnet describes rain.","Food:Group die Birne with fruit and die Zwiebel with vegetables.","Object:Die Kiste holds things. Die Treppe connects levels."],
+  "The phrase in der Kiste describes a location, which is why die changes to der.",
+  "Memorizing der Kiste as the dictionary form");
+addRecall("german", "Modul 4 · Lektion 1: Kannst du inlineskaten?", "DE09",
+  "Use können for ability and brauchen for the equipment an activity needs.",
+  "Ich kann … / Ich brauche …",
+  "Choose an activity such as Rad fahren.|“Ich kann Rad fahren.”|Name the equipment → “Ich brauche ein Fahrrad.”",
+  "Use ein with a neuter object.",
+  ["Ability:Kannst du …? asks what a friend can do.","Order:After a modal, put the activity infinitive at the end.","Need:Brauchen takes an accusative object, such as einen Ball.","Owner:Markus’s bike is sein Fahrrad. The owner determines sein."],
+  "Fahrrad is neuter, so the article remains ein after brauche.",
+  "Using einen Fahrrad");
+addRecall("german", "Modul 4 · Lektion 2: Wohin fährst du in Urlaub?", "DE10",
+  "Use a destination phrase for where you are going and a time phrase for when.",
+  "Wohin? → ans Meer / Wann? → im Juli",
+  "“Wir fahren im Juli ans Meer.”|Im Juli gives the month. Ans Meer gives the destination.|Add a weather detail → “Es ist sonnig.”",
+  "Use ans Meer to express movement.",
+  ["Destination:Use nach for many cities and countries without articles.","Water:Ans Meer means to the seaside. Am Meer describes being there.","Country with article:Use in die Türkei for travel to Turkey.","When:Use im with months and seasons and am with days."],
+  "Im Juli answers when, while ans Meer answers where to.",
+  "Answering Wohin? with am Meer");
+addRecall("german", "Modul 4 · Lektion 3: Alles Gute zum Geburtstag!", "DE11",
+  "Use werden for turning an age. Use für with an accusative pronoun when giving a gift.",
+  "Wer wird …? / Für wen …?",
+  "“Lina wird zwölf.” She is turning twelve.|“Das Geschenk ist für Lina.”|Replace Lina with a pronoun → “Es ist für sie.”",
+  "Use für dich when the gift is for a friend.",
+  ["Age:Use werden when someone turns a new age.","Date:Use am plus an ordinal, as in am ersten Mai.","Year:Read 2004 as zweitausendvier.","Recipient:Für takes accusative forms such as mich, dich and sie."],
+  "Für takes the accusative. The feminine pronoun sie keeps the same form.",
+  "Writing für du");
+addRecall("german", "Modul 5 · Lektion 1: Krank, gesund, ungesund", "DE12",
+  "Use tut for one aching body part and tun for more than one.",
+  "der Kopf → tut weh / die Füße → tun weh",
+  "“Mein Arm tut mir weh.”|Change one arm to both arms.|“Meine Arme tun mir weh.”",
+  "Match it to the number of aching body parts.",
+  ["Pain:One body part takes tut weh and several take tun weh.","Person:Mir and dir identify who feels the pain.","Illness:Use haben with Fieber or Husten and sein with krank.","Advice:Du sollst … introduces advice and the action closes the sentence."],
+  "Arme is plural, so tun changes even though the person remains mir.",
+  "Matching tut to mir");
+addRecall("german", "Activities &amp; Sports", "DE13",
+  "Pair each activity with its usual verb. Some sports need only one verb.",
+  "Tennis spielen / Rad fahren / schwimmen",
+  "Choose a sport played with a ball.|“Ich spiele Fußball.”|For swimming use “Ich schwimme.”",
+  "Conjugate schwimmen by itself.",
+  ["Ball games:Pair Tennis and Fußball with spielen.","Wheels:Use Rad fahren for cycling and inlineskaten for inline skating.","Single verb:Joggen, reiten and schwimmen can name an activity alone.","Gear:Das Fahrrad is the bicycle, while Rad fahren names the activity."],
+  "Fußball names a game, while schwimmen already expresses the action.",
+  "Writing schwimmen spielen");
+addRecall("german", "Dialogue &amp; Word Order", "DE14",
+  "Build the question to fit the answer, then check the verb position.",
+  "Was spielst du? ↔ Ich spiele Tennis.",
+  "To ask for information, start with a question word.|For a yes-or-no question, start with the conjugated verb.|“Spielst du Tennis?”",
+  "Use Was spielst du?",
+  ["Information:Was asks for the hobby and takes the verb next.","Confirmation:Begin a yes-or-no question with the verb.","Answer:In a statement, place the conjugated verb second.","Modal:In Kannst du reiten? the action comes last."],
+  "Moving spielst before du changes a statement into a yes-or-no question.",
+  "Writing Was du spielst? as a direct question");
+addRecall("german", "Modal Verbs &amp; Infinitives", "DE15",
+  "Only the modal changes with the subject. The action verb stays in its infinitive form.",
+  "Sie will … lernen. / Wir wollen … lernen.",
+  "“Mia will schwimmen lernen.”|Replace Mia with wir and change the modal.|“Wir wollen schwimmen lernen.”",
+  "Use wir wollen lernen.",
+  ["Modal ending:Match the first verb to the subject.","Activity:Place the unchanged action verb last.","Course:Use einen Kurs besuchen for attending a course.","Equipment:After brauchen, use einen for a masculine singular object."],
+  "The plural subject changes will to wollen while both action words keep their infinitive forms.",
+  "Writing wir will lernen");
+addRecall("german", "Equipment &amp; Vocabulary", "DE16",
+  "Match the equipment to the sport, then choose the correct object article.",
+  "der Ball → einen Ball / das Brett → ein Brett",
+  "“Ich will surfen.”|The equipment is das Surfbrett.|“Ich brauche ein Surfbrett.”",
+  "Check the noun’s gender first.",
+  ["Racket:Der Tennisschläger goes with Tennis spielen.","Wheels:Ein Fahrrad goes with Rad fahren, while Inlineskates go with inlineskaten.","Water:Das Surfbrett belongs with surfen.","Animal:Ein Pferd is needed for reiten."],
+  "The neuter noun Surfbrett takes ein as the direct object.",
+  "Using einen for every piece of gear");
+addRecall("german", "Favourite Hobby", "DE17",
+  "Describe a hobby with the activity, when you do it and what you need.",
+  "Was? → Wann? → Was brauchst du?",
+  "“Ich spiele gern Tennis.”|“Am Samstag spiele ich mit Freunden.”|“Ich brauche einen Tennisschläger.”",
+  "Give a time such as am Samstag.",
+  ["Activity:Was machst du gern? asks what you enjoy.","Time:Wann? needs a time such as am Wochenende.","Place:Wo? takes a location such as im Park.","Equipment:Was brauchst du? calls for an object rather than a time."],
+  "Each sentence supplies a different detail about the same activity.",
+  "Answering Wann? with im Park");
+addRecall("german", "Possessive Articles", "DE18",
+  "Choose the stem from the owner. Choose its ending from the noun’s gender, number and case.",
+  "ich → mein / du → dein / wir → unser",
+  "“Das ist mein Ball.” Ball is masculine.|After suchen the ball is the direct object.|“Ich suche meinen Ball.”",
+  "Add en to form meinen Ball.",
+  ["Owner:Ich gives mein, du gives dein and wir gives unser.","His or her:Choose sein for a male owner and ihr for a female owner.","Noun:Feminine and plural direct objects use an e ending.","Masculine object:Mein Ball becomes meinen Ball after suchen."],
+  "The owner stays the same but the ball changes from subject to direct object.",
+  "Using mein Ball after suche");
+addRecall("german", "Modul 4 – Test: Sport", "DE19",
+  "Combine reading clues about a sport with modal position and equipment vocabulary.",
+  "Sport → action → equipment",
+  "“Tom möchte am Freitag Fußball spielen.”|Find the time and the final infinitive.|The equipment fits the sport → “Er braucht einen Ball.”",
+  "Match time clues to Wann and objects to Was.",
+  ["Reading:Distinguish players, the goalkeeper and the referee.","Ability:Use können when a player is able to do something.","Ownership:Gehören asks who owns the equipment.","Word order:Keep an infinitive after time and equipment phrases."],
+  "The noun Fußball identifies the game and spielen names the action.",
+  "Treating Freitag as equipment");
+addRecall("german", "Time &amp; Travel Prepositions", "DE20",
+  "Choose a time preposition by the size of the time unit. Read destination phrases as chunks.",
+  "um 8 Uhr / am Montag / im Mai",
+  "Start with the month → “Im Mai …”|Add a journey to the mountains.|“Im Mai fahren wir in die Berge.”",
+  "Use am Morgen for the morning.",
+  ["Clock:Use um for an exact hour.","Day:Use am for a weekday and many parts of the day.","Month:Im goes with months and seasons.","Travel:Nach Berlin, an den Bodensee and in die Berge are destination phrases."],
+  "The month uses im, while the movement toward mountains uses in die.",
+  "Using im Morgen");
+addRecall("german", "Weather Vocabulary", "DE21",
+  "Weather can use sein plus an adjective or a verb on its own.",
+  "Es ist windig. / Es regnet.",
+  "For “cloudy,” choose the adjective bewölkt.|Add ist → “Es ist bewölkt.”|For snow, use the verb → “Es schneit.”",
+  "Say Es regnet.",
+  ["Adjective:Use ist before sonnig, bewölkt or windig.","Verb:Regnet and schneit already contain the verb ending.","Storm:Es blitzt describes lightning and es donnert describes thunder.","Question:Wie ist das Wetter? asks about conditions."],
+  "Bewölkt describes a condition, while schneit expresses the event by itself.",
+  "Writing Es ist regnet");
+addRecall("german", "W-Questions &amp; Holiday", "DE22",
+  "The question word tells you what kind of detail to supply.",
+  "Wer → person / Wann → time / Wohin → destination",
+  "“Wohin fährst du?” asks for a place you are traveling to.|“Ich fahre nach Berlin.”|“Warum?” instead asks for a reason.",
+  "Use wohin for the destination.",
+  ["Person:Wer asks who, while mit wem asks with whom.","Place:Wo asks where, wohin where to and woher where from.","Time:Wann asks when and wie lange asks duration.","Reason:Warum asks why and can be answered with weil."],
+  "Nach Berlin gives a destination, so the question needs wohin.",
+  "Using woher for the next stop");
+addRecall("german", "Holiday Test", "DE23",
+  "Read a holiday description in three parts. Identify time, destination and weather.",
+  "im Winter → in die Berge → kalt",
+  "“Im Winter reisen wir in die Berge.”|The first phrase tells when. The second tells where to.|“Dort ist es kalt” adds the weather.",
+  "Give a companion for the first and a time for the second.",
+  ["Season:Im Sommer and im Winter answer when.","Destination:Use nach with a city and in die with Türkei.","Companion:Mit meiner Familie answers who goes along.","Weather:Check the described conditions before selecting the activity."],
+  "In die Berge shows travel toward the mountains, while im Winter sets the season.",
+  "Confusing mit wem and wann");
+addRecall("german", "Years, Professions &amp; Objects", "DE24",
+  "Group vocabulary by function. Split a year into pronounceable parts.",
+  "1996 → neunzehnhundert + sechsundneunzig",
+  "For 1996, begin with nineteen hundred.|Say the units before the tens in 96.|neunzehnhundertsechsundneunzig",
+  "Reverse the parts to sechsundneunzig.",
+  ["Years:Read 1988 as nineteen hundred plus eighty-eight in German.","Modern years:After 2000, begin with zweitausend for years such as 2013.","Jobs:Eine Schauspielerin acts and a Sänger sings.","Objects:Die Einladung is an invitation and das Geschenk a gift."],
+  "German joins the units before the tens with und, so 96 begins with sechs.",
+  "Writing neunzigundsechs");
+addRecall("german", "The Verb Werden", "DE25",
+  "Use werden to describe becoming something or reaching a new age.",
+  "ich werde / du wirst / er wird / wir werden",
+  "“Wie alt wirst du?” asks how old you will turn.|Change the subject to ich.|“Ich werde zwölf.”",
+  "Use ich werde zwölf.",
+  ["First person:Ich werde describes my change.","Singular shift:Du wirst and er wird use i instead of e.","Plural:Wir werden and ihr werdet have different endings.","Meaning:An age with werden means turning that age. A profession means becoming one."],
+  "The answer changes from the listener du to the speaker ich.",
+  "Saying ich bin zwölf for a future birthday");
+addRecall("german", "Sollen &amp; Imperative", "DE26",
+  "Use sollen for advice or an instruction. Use the imperative for a direct command.",
+  "Du sollst kommen. → Komm!",
+  "Start with the infinitive machen.|For one friend, use the stem and leave out du.|“Mach die Tür zu!”",
+  "Move an to the end.",
+  ["Advice:Sollen expresses what someone should do.","Singular command:Use Komm! for one friend. Some stems change, as in Nimm!","Group command:Use the ihr form without the pronoun, as in Kommt!","Separable verb:Anrufen splits in Ruf mich an!"],
+  "The direct command addresses one friend, so the verb starts the sentence and du drops out.",
+  "Keeping the prefix on anrufen in a command");
+addRecall("german", "Birthday &amp; Accusative Pronouns", "DE27",
+  "Say a date with am. Use the accusative after für.",
+  "ich → mich / du → dich / er → ihn",
+  "“Ich habe am dritten Mai Geburtstag.”|“Ist die Karte für Max?” asks about the recipient.|Replace Max → “Ja, sie ist für ihn.”",
+  "Choose the accusative für ihn.",
+  ["Birthday:Use am with an exact day and im with a month.","Recipient:Für wen asks who receives the object.","Pronoun:Ich becomes mich, du becomes dich and er becomes ihn.","Plural:Wir becomes uns and ihr becomes euch after für."],
+  "The pronoun replaces Max, a masculine singular recipient after für.",
+  "Using für ihm");
+addRecall("german", "Health &amp; Body Parts", "DE28",
+  "Group body parts with singular and plural forms, then connect them to a symptom.",
+  "der Fuß → die Füße / das Bein → die Beine",
+  "“Mein Fuß tut weh.” One foot hurts.|Change the noun to its plural.|“Meine Füße tun weh.”",
+  "The symptom is Husten.",
+  ["Face:Das Auge helps you see and der Mund helps you eat.","Body:Das Knie is the knee, der Fuß the foot and die Zehe a toe.","Symptoms:Husten is a cough and Fieber is fever.","Medicine:Hustensaft names cough syrup, distinct from the symptom."],
+  "The change from Fuß to Füße makes the subject plural and requires tun.",
+  "Calling Hustensaft the illness");
+addRecall("german", "Health Dialogues &amp; Grammar", "DE29",
+  "Recognize the person in the question before choosing a reply.",
+  "Wie geht es dir? ↔ Mir geht es gut.",
+  "A friend asks how you feel.|Reply with mir when talking about yourself.|“Mir geht es heute besser.”",
+  "Say Mir geht es gut.",
+  ["Greeting:Wie geht es dir? invites a response about well-being.","Speaker:Use mir for myself and dir for one familiar listener.","Symptoms:Use ich habe Fieber but ich bin krank.","Plural:With deinen Eltern the response can refer to ihnen."],
+  "The question addresses you, but your reply describes yourself, so dir changes to mir.",
+  "Answering with Ich geht gut");
+addRecall("german", "Reading Comprehension – Daniela", "DE30",
+  "Keep the people separate. Use comparison words to link facts in the passage.",
+  "Daniela ist zwei Jahre älter als Simona.",
+  "The story gives Daniela’s age and says Simona is younger.|Jünger tells you to subtract the age gap to find Simona’s age.|Check that the younger sister has the smaller age.",
+  "Subtract two from the older age.",
+  ["Names:Daniela is the narrator’s focus. Simona is her sister.","Age:Zwei Jahre jünger means two years younger.","Travel:Zu Fuß means on foot and mit dem Rad means by bike.","Background:Separate the school town from the father’s country of origin and the language used at home."],
+  "A younger sibling’s age is the older child’s age minus the gap.",
+  "Adding two for jünger");
+addRecall("german", "Symptoms &amp; Body Parts", "DE31",
+  "Choose the verb pattern that fits the symptom or feeling.",
+  "Ich habe … / Ich fühle mich …",
+  "Use a noun such as Husten after habe.|“Ich habe Husten.”|For a feeling use “Ich fühle mich müde.”",
+  "Include mich after fühle.",
+  ["Noun:Use haben with Fieber, Halsweh or Kopfschmerzen.","Feeling:Use sich fühlen with an adjective such as müde.","Body part:Bein means leg, Bauch means belly and Hals means throat or neck.","Agreement:One part takes tut weh. Several take tun weh."],
+  "Müde describes a state, so the reflexive phrase fits better than haben.",
+  "Writing ich fühle müde");
+addRecall("german", "By School – W2 HW G6", "DE32",
+  "Check meaning first, then match the modal ending to the subject and place the action last.",
+  "Meaning → subject → infinitive",
+  "The speaker says a group has to leave now.|Necessity suggests müssen and the subject is wir.|“Wir müssen jetzt gehen.”",
+  "Look for an obligation and choose the matching form of müssen.",
+  ["Meaning:Distinguish skill, wish and necessity before choosing the verb.","Singular:Du takes kannst, willst and musst.","Plural:Wir takes können, wollen and müssen, while ihr takes könnt, wollt and müsst.","Order:In a yes-or-no question the modal moves first and the action stays last."],
+  "The group has no choice about leaving, which calls for müssen with wir.",
+  "Using kann for a requirement");
 
 function extendedModel(model,code){
   if (code==='SC02') {

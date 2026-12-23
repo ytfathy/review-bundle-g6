@@ -1,10 +1,13 @@
 // Only this sample and the renderer are shared with the anonymous demo.
 const mathRecall = {
-  'M4.2': [
-    'Multiply as whole numbers. Count all the decimal places in both factors, then place the decimal point in the product.',
-    'decimal',
-    'Find 2.4 × 0.35.|24 × 35 = 840. Count 1 + 2 = 3 decimal places.|0.840 = 0.84',
-    'Keep the final zero until the decimal point is in place. Since 0.35 is less than 1, the answer should be smaller than 2.4.']
+  "M4.2": [
+    "Multiply as whole numbers. Count all the decimal places in both factors, then place the decimal point in the product.",
+    "decimal",
+    "Find 2.4 × 0.35.|24 × 35 = 840. Count 1 + 2 = 3 decimal places.|0.840 = 0.84",
+    "Place the point first, then trim trailing zeros.",
+    ["Estimate:2.4 × 0.35 lies between 0 and 2.4.","Whole digits:Ignore both points while multiplying. Keep zeros in the product.","Place count:Add the two decimal-place counts, including zeros after a point.","Small products:If digits run out, put zeros before them. 0.2 × 0.03 = 0.006."],
+    "Tenths times hundredths give thousandths, so 840 thousandths is 0.840.",
+    "Dropping the zero from 840 too soon gives 0.084"]
 };
 
 function recallModel(key) {
@@ -18,10 +21,38 @@ function addRecall(id, title, code, ...card) {
   if (recallBySubject.has(key)) throw new Error('Duplicate recall lesson '+key);
   recallBySubject.set(key,{code,card});
 }
-addRecall("science", "Unit 4 · Lesson 1: Chemical Reactions", "SC01", "A chemical reaction rearranges atoms into new substances. A physical change keeps the substance the same.", "Reactants → rearranged atoms → products", "Compare melting ice with rusting iron.|Liquid water is still water. Rust has different properties from iron.|Rusting makes a new substance. Melting changes state.", "Bubbles can also appear when water boils. Look for evidence that a new substance formed.");
-addRecall("ess", "Lesson 10: The Vikings", "SS07", "Vikings were Scandinavian seafarers with varied roles. Use evidence to identify a role.", "Voyages / Trade / Community life", "A ship carrying goods suggests trade.|An outdoor assembly called the Thing points to local government.|Together these clues show a society with more than warriors.", "Runes were writing symbols. The Thing was an assembly.");
-addRecall("english", "2.4 Possessive pronouns and adjectives", "EN18", "A possessive adjective goes before a noun. A possessive pronoun can stand alone.", "my → mine / her → hers / our → ours", "“This is our tent.” The noun follows our.|Remove the repeated noun in “That tent is our tent.”|“That tent is ours.”", "Its shows ownership. It’s stands for it is or it has.");
-addRecall("german", "Modalverben konjugieren", "DE01", "Match the modal verb to the subject. In the present tense, ich and er/sie/es share a form.", "ich kann / du kannst / wir können", "Start with wollen and the subject du.|The du form is willst. Keep the other verb at the end.|Du willst heute spielen.", "Check whether sie means she or they. Sie with a capital can also mean formal you.");
+addRecall("science", "Unit 4 · Lesson 1: Chemical Reactions", "SC01",
+  "A chemical reaction rearranges atoms into new substances. A physical change keeps the substance the same.",
+  "Reactants → rearranged atoms → products",
+  "Compare melting ice with rusting iron.|Liquid water is still water. Rust has different properties from iron.|Rusting makes a new substance. Melting changes state.",
+  "Boiling changes state without making a new substance.",
+  ["Identity:Mass and volume depend on sample size. Compare density, melting point and solubility under matching conditions.","Property:Flammability describes what could happen. Burning is the change itself.","Evidence:Gas, light or a new solid can suggest a reaction. Confirm a new substance.","Two changes:Wax melts physically while wax vapor burns chemically."],
+  "Rust has different properties from iron, whereas melted ice keeps the same water molecules.",
+  "Calling every bubble a reaction");
+addRecall("ess", "Lesson 10: The Vikings", "SS07",
+  "Vikings were Scandinavian seafarers with varied roles. Use evidence to identify a role.",
+  "Voyages / Trade / Community life",
+  "A ship carrying goods suggests trade.|An outdoor assembly called the Thing points to local government.|Together these clues show a society with more than warriors.",
+  "They were symbols used to write.",
+  ["Homeland:Denmark, Norway and Sweden formed the Viking heartland.","Voyages:Vikings sailed to trade, raid, explore and settle.","Government:At the Thing, free members of the community met to discuss laws and disputes.","Writing:The futhark used runes. Memorial stones could honor individuals in public."],
+  "Trade goods and legal assemblies support different conclusions about Viking society.",
+  "Treating runes as a spoken language");
+addRecall("english", "2.4 Possessive pronouns and adjectives", "EN18",
+  "A possessive adjective goes before a noun. A possessive pronoun can stand alone.",
+  "my → mine / her → hers / our → ours",
+  "“This is our tent.” The noun follows our.|Remove the repeated noun in “That tent is our tent.”|“That tent is ours.”",
+  "Use our tent before the noun or ours alone.",
+  ["Before a noun:My, your, her, our and their introduce something owned.","Standing alone:Mine, yours, hers, ours and theirs replace an entire noun phrase.","Same shape:His works both ways in “his coat” and “the coat is his.”","Find the owner:Trace the possessive back to its antecedent, even if another noun is closer."],
+  "Ours replaces the whole phrase our tent, so no second noun follows.",
+  "Writing “ours tent”");
+addRecall("german", "Modalverben konjugieren", "DE01",
+  "Match the modal verb to the subject. In the present tense, ich and er/sie/es share a form.",
+  "ich kann / du kannst / wir können",
+  "Start with wollen and the subject du.|The du form is willst. Keep the other verb at the end.|Du willst heute spielen.",
+  "The singular form is er kann.",
+  ["Singular:Ich and er use kann, will or muss without an extra ending.","Du:Add st in kannst and willst. Use musst with müssen.","Plural:Wir and sie use können, wollen and müssen. Ihr takes könnt, wollt and müsst.","Formal:Sie takes the plural verb form even for one listener."],
+  "Du takes willst, while spielen stays unchanged as the infinitive.",
+  "Writing er kannt");
 
 function recallLessons(id='math') {
   const {secs,qs} = BANK[id];
@@ -56,7 +87,7 @@ function showRecall(sub,code) {
   const groups = [...new Set(lessons.map(l=>l.group))];
   const at = lessons.indexOf(active);
   const link = l=>'#'+id+'/recall/'+l.code;
-  const [rule,model,steps,tip] = active.card;
+  const [rule,model,steps,tip,cues,why,trap] = active.card;
   document.title = active.code+' · Quick Recall | Grade 6 '+name;
   app.style.setProperty('--c',sub.c);
   app.innerHTML = `<section class="recall">
@@ -73,9 +104,14 @@ function showRecall(sub,code) {
     <div class="rc-count"><strong>${active.code}</strong>Lesson ${at+1} of ${lessons.length}</div>
     <h2>${active.title}</h2>
     <p>${rule}</p><div class="rc-model">${id==='math'?recallModel(model):subjectModel(model,active.code)}</div>
+    <dl class="rc-cues">${cues.map(c=>{
+      const split=c.indexOf(':');
+      return `<div><dt>${c.slice(0,split)}</dt><dd>${c.slice(split+1)}</dd></div>`;
+    }).join('')}</dl>
     <details open><summary>${id==='math'?'Worked example':'See it in action'}</summary>
-    <ol>${steps.split('|').map(s=>`<li>${s}</li>`).join('')}</ol></details>
-    <aside><b>Quick tip</b> ${tip}</aside>
+    <ol>${steps.split('|').map(s=>`<li>${s}</li>`).join('')}</ol>
+    <div class="rc-why"><b>Why it works</b> ${why}</div></details>
+    <aside><div><b>Common trap</b> ${trap}</div><div><b>Correction</b> ${tip}</div></aside>
     <div class="rc-actions"><a class="btn" href="#${id}/practice/${active.code}">Practice This Lesson</a>
     ${at>0?`<a href="${link(lessons[at-1])}">← Previous</a>`:''}
     ${at<lessons.length-1?`<a href="${link(lessons[at+1])}">Next →</a>`:''}</div>

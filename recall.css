@@ -69,3 +69,11 @@
 .rc-bracket span{background:white;border-radius:8px;padding:10px 0}
 .rc-bracket span:nth-child(even){background:#8f1d3f;color:white}
 @media(max-width:600px){.rc-atoms{gap:4px;font-size:14px}.rc-atoms i{width:clamp(14px,5vw,22px);line-height:clamp(14px,5vw,22px);font-size:11px}.rc-timeline div,.rc-bracket span{font-size:14px}.rc-timeline small,.rc-bracket small{font-size:12px}.rc-bracket{gap:3px}}
+.rc-cues{margin:16px 0;line-height:1.45}
+.rc-cues div{display:grid;grid-template-columns:26% 1fr;gap:14px;padding:9px 0;border-bottom:1px solid #e6ebf2}
+.rc-cues dt,.rc-why b{color:var(--navy);font-weight:800}
+.rc-cues dd{margin:0}
+.rc-why{background:#ecf8f5;padding:12px 15px;border-radius:10px;font-size:15px}
+.rc-why b{margin-right:5px}
+.rc-card aside div+div{margin-top:5px}
+@media(max-width:560px){.rc-cues div{display:block}.rc-cues dt{margin-bottom:2px}}
